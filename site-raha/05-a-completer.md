@@ -1,0 +1,35 @@
+# Ce que RAHA doit fournir avant la mise en ligne
+
+À faire remplir par RAHA. Tant que ces points manquent, le site affiche `[À COMPLÉTER]` ou ne les mentionne pas.
+
+## Informations
+
+- [ ] Adresse e-mail de contact (de préférence au nom de l'entreprise, par exemple contact@…)
+- [ ] Le numéro qui a WhatsApp (et qui répond aux demandes de devis)
+- [ ] Horaires d'ouverture
+- [ ] Villes, régions ou pays desservis par la route
+- [ ] Types de camions et capacités (plateau, benne, porte-conteneur, citerne… en tonnes)
+- [ ] Année de création, et quelques phrases du dirigeant sur l'histoire de l'entreprise
+- [ ] Nom du responsable de la publication (mentions légales)
+- [ ] Les camions ont-ils un traceur GPS ? (pour pouvoir écrire « suivi » sans promettre plus que la réalité)
+- [ ] Clients de référence qu'on peut citer, **avec leur accord écrit**
+- [ ] Le commerce général : on le montre sur le site ou pas ?
+
+## Logo
+
+- [ ] Version vectorielle (SVG, PDF ou AI) ou PNG à fond transparent, auprès de la personne qui l'a créé
+
+## Photos (prises au téléphone, en plein jour, à l'horizontale)
+
+- [ ] 2 ou 3 camions RAHA propres, logo visible, de trois-quarts avant
+- [ ] Un camion en cours de chargement
+- [ ] Un conteneur sur un camion RAHA (pour le transit)
+- [ ] La façade des locaux, rue Richard Bell
+- [ ] L'équipe (avec l'accord de chacun)
+
+Éviter les plaques d'immatriculation lisibles si RAHA préfère, et les photos dans l'enceinte du port si c'est interdit.
+
+## Comptes à créer
+
+- [ ] Fiche Google Business Profile (Google Maps) : voir `06-referencement-et-mise-en-ligne.md`
+- [ ] Nom de domaine (par exemple rahatransport.cm ou raha-transport.com) : vérifier qu'il est libre

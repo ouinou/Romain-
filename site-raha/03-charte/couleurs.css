@@ -1,0 +1,12 @@
+/* Charte RAHA TRANSPORT : variables CSS à reprendre dans n'importe quel design */
+:root {
+  --raha-vert: #379A4B;
+  --raha-vert-profond: #2C7F3D; /* fonds avec texte blanc (contraste 5:1) */
+  --raha-orange: #F47821;
+  --raha-jaune: #FBED04;
+  --raha-vert-fonce: #123F32;
+  --raha-vert-pale: #EEF6F0;
+  --raha-blanc: #FFFFFF;
+  --police-titres: "Montserrat", Arial, sans-serif;
+  --police-texte: "Inter", Arial, sans-serif;
+}
