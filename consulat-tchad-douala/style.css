@@ -45,7 +45,7 @@ a{color:var(--bleu-2)}
 .btn-bleu{background:var(--bleu);color:#fff}
 
 /* Sections */
-section{padding:56px 0}
+section{padding:56px 0;scroll-margin-top:80px}
 .fond-gris{background:var(--fond)}
 h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 .chapeau{color:var(--gris);margin:0 0 32px;max-width:720px}
@@ -101,7 +101,7 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 
 /* Pied de page */
 .pied{background:#0d1a33;color:#c9d1e0;padding:40px 0 20px;font-size:.9rem}
-.pied .conteneur{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+.pied .conteneur{display:grid;grid-template-columns:2fr 1fr 1.3fr 1fr;gap:32px}
 .pied h4{color:#fff;margin:0 0 10px;font-size:1rem}
 .pied a{color:#c9d1e0;text-decoration:none}
 .pied ul{list-style:none;padding:0;margin:0}
