@@ -7,12 +7,13 @@
 - [x] Adresses e-mail : direction@, info@, daf@, logistique@rahatransportt.com
 - [ ] Comptes Formspree : 4 formulaires (direction, info, daf, logistique), adresses confirmées, identifiants collés dans `js/formspree.js` (voir `07-formulaire-formspree.md`)
 - [ ] Le numéro qui a WhatsApp (et qui répond aux demandes de devis)
-- [ ] Horaires d'ouverture
+- [x] Horaires : 9 h – 18 h
 - [x] Destinations : corridor Douala – N'Djamena et couverture nationale au Tchad (Sud, Centre, Nord-Ouest, Nord, Est)
-- [ ] Types de camions et capacités (plateau, benne, porte-conteneur, citerne… en tonnes)
+- [x] Flotte : plus de 50 camions ; équipe : plus de 12 collaborateurs et des stagiaires
+- [ ] Types de camions et capacités (facultatif) (plateau, benne, porte-conteneur, citerne… en tonnes)
 - [x] Création : juin 2024, SARL, Douala
 - [ ] Quelques phrases du dirigeant sur l'histoire de l'entreprise
-- [ ] Nom du responsable de la publication (mentions légales)
+- [x] Direction générale : Abakar Ibrahim Kodrey (mot du Directeur général fourni)
 - [ ] Les camions ont-ils un traceur GPS ? (pour pouvoir écrire « suivi » sans promettre plus que la réalité)
 - [ ] Clients de référence qu'on peut citer, **avec leur accord écrit**
 - [ ] Le commerce général : on le montre sur le site ou pas ?
@@ -40,3 +41,8 @@
 
 - [ ] Fiche Google Business Profile (Google Maps) : voir `06-referencement-et-mise-en-ligne.md`
 - [x] Nom de domaine : rahatransportt.com (avec deux « t »)
+
+## Facultatif
+
+- [ ] Photo du Directeur général, pour la rubrique « Mot du Directeur général »
+- [ ] Préciser les jours d'ouverture (9 h – 18 h : du lundi au vendredi ? le samedi ?)

@@ -17,7 +17,7 @@ window.addEventListener('scroll', surDefilement, { passive: true });
 surDefilement();
 
 // Éléments qui apparaissent quand ils entrent à l'écran
-const cibles = document.querySelectorAll('.entete-section, .metier, .deux-colonnes > *, .engagement, .region, .metier-detail, .bloc, .bandeau-image .conteneur, .titre-couverture, .encadre');
+const cibles = document.querySelectorAll('.entete-section, .metier, .deux-colonnes > *, .engagement, .region, .metier-detail, .bloc, .bandeau-image .conteneur, .titre-couverture, .encadre, .mot-titre, .mot-texte, .types-stage > div');
 cibles.forEach((el, i) => { el.classList.add('apparait'); el.style.transitionDelay = `${(i % 4) * 80}ms`; });
 if ('IntersectionObserver' in window) {
   const obs = new IntersectionObserver((entrees) => {
@@ -30,18 +30,18 @@ if ('IntersectionObserver' in window) {
 
 document.querySelectorAll('[data-annee]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
-// Formulaire de contact : le service choisi décide de la destination.
-// Envoi direct par Formspree (un formulaire par service, voir js/formspree.js).
-// Sans identifiant Formspree, ou si l'envoi échoue, la messagerie du visiteur s'ouvre
-// avec le message prêt, adressé au bon service : aucune demande n'est perdue.
-const form = document.getElementById('contact');
-if (form) {
+// Formulaires (contact et demande de stage) : envoi direct par Formspree, un formulaire par
+// destination (voir js/formspree.js). Contact : la destination est le service choisi dans la liste ;
+// stage : elle est fixée par data-destination. Sans identifiant Formspree, ou si l'envoi échoue,
+// la messagerie du visiteur s'ouvre avec le message prêt : aucune demande n'est perdue.
+document.querySelectorAll('form[data-formulaire]').forEach((form) => {
   const domaine = form.dataset.domaine;
   const erreur = form.querySelector('.erreur');
   const confirmation = form.querySelector('.confirmation');
   const bouton = form.querySelector('.btn-envoyer');
+  const texteBouton = bouton.textContent;
   const ids = window.RAHA_FORMSPREE || {};
-  const message = (lignes, lien, adresse) => {
+  const afficher = (lignes, lien, adresse) => {
     confirmation.hidden = false;
     confirmation.innerHTML = '';
     lignes.forEach((t) => { const p = document.createElement('p'); p.textContent = t; confirmation.appendChild(p); });
@@ -58,45 +58,52 @@ if (form) {
     const invalide = champs.find((c) => !c.checkValidity());
     if (invalide) {
       erreur.hidden = false;
-      erreur.textContent = invalide.id === 'service'
+      erreur.textContent = invalide.name === 'service'
         ? 'Choisissez le service concerné par votre demande.'
         : 'Merci de remplir les champs obligatoires (adresse e-mail valide).';
       invalide.focus();
       return;
     }
     erreur.hidden = true;
-    if (form.elements._gotcha && form.elements._gotcha.value) return; // robot : on n'envoie rien
-    const v = (n) => form.elements[n].value.trim();
-    const service = form.elements.service;
-    const adresse = `${service.value}@${domaine}`;
-    const libelle = service.options[service.selectedIndex].text;
-    const corps = [`Service : ${libelle}`, '', v('message'), '', '---', `${v('nom')}${v('societe') ? ` · ${v('societe')}` : ''}`, `Tél. : ${v('telephone')}`, `E-mail : ${v('email')}`].join('\n');
-    const lien = `mailto:${adresse}?subject=${encodeURIComponent(`[Site web] ${v('objet')}`)}&body=${encodeURIComponent(corps)}`;
+    if (form.elements._gotcha && form.elements._gotcha.value) return; // robot : rien n'est envoyé
+    const v = (n) => (form.elements[n] ? form.elements[n].value.trim() : '');
+    const choix = form.elements.service;
+    const local = choix ? choix.value : form.dataset.destination;
+    const cle = choix ? choix.value : form.dataset.cle;
+    const libelle = choix ? choix.options[choix.selectedIndex].text : form.dataset.libelle;
+    const adresse = `${local}@${domaine}`;
+    const objet = v('objet') || `${libelle} – ${v('type_stage')} – ${v('nom')}`;
+    // Tous les champs remplis, avec leur libellé
+    const donnees = {};
+    [...form.elements].forEach((el) => {
+      if (!el.name || el.name.startsWith('_') || !el.value.trim()) return;
+      const lab = form.querySelector(`label[for="${el.id}"] > span`);
+      const nom = lab ? lab.textContent.replace('*', '').trim() : el.name;
+      donnees[nom] = el.tagName === 'SELECT' ? el.options[el.selectedIndex].text : el.value.trim();
+    });
+    const corps = Object.entries(donnees).map(([k, val]) => `${k} : ${val}`).join('\n');
+    const lien = `mailto:${adresse}?subject=${encodeURIComponent(`[Site web] ${objet}`)}&body=${encodeURIComponent(corps)}`;
     const ouvrirMessagerie = (avant) => {
-      message([...(avant || []), `Votre messagerie s'ouvre avec le message adressé à : ${libelle} (${adresse}). Vérifiez-le, puis envoyez-le.`], lien, adresse);
+      afficher([...(avant || []), `Votre messagerie s'ouvre avec le message adressé à : ${libelle} (${adresse}). Vérifiez-le, puis envoyez-le.`], lien, adresse);
       window.location.href = lien;
     };
-    const id = (ids[service.value] || '').trim();
+    const id = (ids[cle] || '').trim();
     if (!id) { ouvrirMessagerie(); return; }
     bouton.disabled = true; bouton.textContent = 'Envoi en cours…';
     try {
       const r = await fetch(`https://formspree.io/f/${encodeURIComponent(id)}`, {
         method: 'POST',
         headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          service: libelle, nom: v('nom'), societe: v('societe'), telephone: v('telephone'),
-          email: v('email'), objet: v('objet'), message: v('message'),
-          _replyto: v('email'), _subject: `[Site web] ${v('objet')} – ${libelle}`,
-        }),
+        body: JSON.stringify({ ...donnees, _replyto: v('email'), _subject: `[Site web] ${objet}${choix ? ` – ${libelle}` : ''}` }),
       });
       if (!r.ok) throw new Error(String(r.status));
       form.reset();
       champs.forEach((c) => c.removeAttribute('aria-invalid'));
-      message([`Merci, votre message a bien été transmis au service : ${libelle}.`, 'Nos équipes vous répondront à l’adresse e-mail indiquée.']);
+      afficher([`Merci, votre ${choix ? 'message' : 'demande'} a bien été transmis${choix ? '' : 'e'} : ${libelle}.`, 'Nos équipes vous répondront à l’adresse e-mail indiquée.']);
     } catch {
       ouvrirMessagerie(['L’envoi direct n’a pas abouti.']);
     } finally {
-      bouton.disabled = false; bouton.textContent = 'Envoyer le message';
+      bouton.disabled = false; bouton.textContent = texteBouton;
     }
   });
-}
+});

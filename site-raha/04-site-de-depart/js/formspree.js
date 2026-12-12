@@ -8,4 +8,5 @@ window.RAHA_FORMSPREE = {
   info: '',        // info@rahatransportt.com       – Informations générales
   daf: '',         // daf@rahatransportt.com        – Administration, finances et gestion commerciale
   logistique: '',  // logistique@rahatransportt.com – Logistique, transport et suivi des opérations
+  stage: '',       // info@rahatransportt.com       – Demandes de stage (peut reprendre l'identifiant « info »)
 };

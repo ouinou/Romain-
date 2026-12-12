@@ -24,7 +24,7 @@ Du débarquement au port jusqu'à la livraison, chaque étape est suivie par la 
 
 **RAHA TRANSPORT en bref**
 Installée à Douala, à proximité du port, RAHA TRANSPORT accompagne les entreprises dans l'acheminement de leurs marchandises et dans les formalités qui l'entourent.
-Siège : Bonadibong, Douala · Création : juin 2024 · SARL · Flotte : [À compléter] · Zones desservies : Cameroun · Tchad (tout le pays)
+Siège : Bonadibong, Douala · Création : juin 2024 · SARL · Flotte : plus de 50 camions · Équipe : plus de 12 collaborateurs · Zones desservies : Cameroun · Tchad · Horaires : 9 h – 18 h
 
 **Zones d'intervention : le corridor Douala – N'Djamena**
 Au départ du port de Douala, l'axe routier vers le Tchad passe par Edéa, Yaoundé, Ngaoundéré, Garoua et Maroua, jusqu'au poste-frontière de Kousséri – Nguéli, puis N'Djamena. Au Tchad, RAHA TRANSPORT assure une couverture nationale, des villes du Sud jusqu'au Nord et à l'Est du pays.
@@ -57,13 +57,20 @@ Chapeau : Transport routier, transit et import-export : RAHA TRANSPORT prend en 
 *Commerce général : prévu dans le code, masqué (activité non pratiquée).*
 
 ## L'entreprise
-Qui sommes-nous : Créée en juin 2024 à Douala sous la forme d'une société à responsabilité limitée (SARL), RAHA TRANSPORT est une entreprise de transport, de transit et d'import-export. Son siège est situé rue Richard Bell, à Bonadibong. [À compléter avec la direction : dirigeant, effectif, flotte, axes desservis.]
+Qui sommes-nous : Créée en juin 2024 à Douala sous la forme d'une société à responsabilité limitée (SARL), RAHA TRANSPORT est une entreprise de transport, de transit et d'import-export. Son siège est situé rue Richard Bell, à Bonadibong. L'entreprise exploite une flotte de plus de 50 camions et compte plus de 12 collaborateurs. Elle accueille également des stagiaires, en formation académique ou professionnelle.
 Nos engagements (les quatre ci-dessus).
-Informations légales : RAHA TRANSPORT SARL (société à responsabilité limitée, créée en juin 2024 à Douala) · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R · Rue Richard Bell, Bonadibong, Douala.
+Informations légales : RAHA TRANSPORT SARL (société à responsabilité limitée, créée en juin 2024 à Douala) · Direction générale : Abakar Ibrahim Kodrey · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R · Rue Richard Bell, Bonadibong, Douala.
+
+**Mot du Directeur général** (page L'entreprise, texte fourni par la direction, repris tel quel)
+Abakar Ibrahim Kodrey, Directeur Général – RAHA TRANSPORT. Devise : « RAHA TRANSPORT, votre partenaire de confiance pour une logistique sans frontières. »
+
+## Stages
+Faire son stage chez RAHA TRANSPORT : stage académique (avec convention de l'établissement) ou professionnel (diplômés, reconversion). Domaines : transport et logistique, transit et dédouanement, import / export, administration et finances, commercial.
+Formulaire : type de stage*, domaine*, nom*, téléphone*, e-mail*, établissement*, niveau d'études*, début souhaité, durée, motivation*. Destination : info@rahatransportt.com. CV et lettre : en réponse à l'accusé de réception, ou par e-mail.
 
 ## Contact
 Nos équipes vous reçoivent à notre siège de Douala et répondent à vos demandes par téléphone et par e-mail.
-Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : [À compléter] · E-mail : Direction générale direction@rahatransportt.com, Informations générales info@rahatransportt.com, Administration, finances et gestion commerciale daf@rahatransportt.com, Logistique, transport et suivi des opérations logistique@rahatransportt.com · Plan d'accès : après création de la fiche Google Maps.
+Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : 9 h – 18 h · E-mail : Direction générale direction@rahatransportt.com, Informations générales info@rahatransportt.com, Administration, finances et gestion commerciale daf@rahatransportt.com, Logistique, transport et suivi des opérations logistique@rahatransportt.com · Plan d'accès : après création de la fiche Google Maps.
 
 **Formulaire de contact : Écrire à nos services**
 Champs : Service concerné (obligatoire, liste déroulante : Direction générale, Informations générales, Administration, finances et gestion commerciale, Logistique, transport et suivi des opérations) · Nom et prénom* · Société · Téléphone* · E-mail* · Objet* · Message*.
