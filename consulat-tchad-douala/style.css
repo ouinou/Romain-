@@ -149,3 +149,4 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 .cadre-portrait figcaption{font-size:.72rem;color:var(--gris);margin-top:8px;line-height:1.35}
 @media (max-width:860px){.cadre-portrait{margin:0 auto}}
 .nomination{font-size:.9rem;color:var(--gris);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--jaune)}
+.galerie .paysage img{aspect-ratio:16/9;object-position:center 30%}
