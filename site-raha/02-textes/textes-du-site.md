@@ -103,3 +103,10 @@ RAHA TRANSPORT travaille aux côtés du Port Autonome de Douala et de compagnies
 Logos fournis par RAHA (fichiers dans `04-site-de-depart/assets/partenaires/`). À confirmer : l'accord écrit de chaque partenaire pour l'usage de son logo, et des versions officielles en haute définition (SVG ou PNG).
 
 Photos retouchées : l'emblème officiel du PAD remplace l'emblème approximatif sur les enseignes, et le logo MSC remplace le sigle « MRC » sur les conteneurs bleus.
+
+### Partenaires ajoutés (décembre 2026)
+
+- Douanes camerounaises (Cameroon Customs) — logo fourni par le client.
+- BGFT – Bureau de Gestion du Fret Terrestre — logo fourni par le client.
+- Phrase d'introduction modifiée : « … de compagnies maritimes internationales et des administrations chargées de la douane et du fret terrestre … ».
+- À vérifier : ces deux organismes sont des administrations publiques. L'usage de leur logo sur un site commercial doit être autorisé, et le mot « partenaire » validé par la direction.
