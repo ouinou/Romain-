@@ -18,7 +18,7 @@ Lien : Découvrir nos métiers
 
 **Nos métiers : Trois métiers, une même chaîne**
 Du débarquement au port jusqu'à la livraison, chaque étape est suivie par la même équipe.
-- Transport routier : Transport de marchandises par camion au départ de Douala : conteneurs, marchandises diverses, matériel.
+- Transport routier : Transport de marchandises par camion au départ de Douala : conteneurs et marchandises diverses.
 - Transit et dédouanement : Suivi des BL, déclarations en douane, mainlevée et enlèvement au port de Douala.
 - Import / Export : Organisation de l'acheminement des marchandises à l'entrée et à la sortie du Cameroun.
 
@@ -48,7 +48,7 @@ Un projet de transport ou de transit ? Nos équipes vous reçoivent à notre si�
 ## Nos métiers
 Chapeau : Transport routier, transit et import-export : RAHA TRANSPORT prend en charge l'acheminement de vos marchandises et les formalités qui l'accompagnent.
 
-**01 Transport routier** : transport de marchandises par camion au départ de Douala, par le corridor Douala – N'Djamena, avec une couverture nationale au Tchad (voir la liste des villes). Enlèvement au port, en entrepôt ou sur site ; conteneurs et marchandises diverses ; matériel et engins [À confirmer] ; livraison au lieu indiqué.
+**01 Transport routier** : transport de marchandises par camion au départ de Douala, par le corridor Douala – N'Djamena, avec une couverture nationale au Tchad (voir la liste des villes). Enlèvement au port, en entrepôt ou sur site ; conteneurs et marchandises diverses ; livraison au lieu indiqué.
 
 **02 Transit et dédouanement** : prise en charge du dossier à l'arrivée au port jusqu'à la sortie, avec une attention aux délais de franchise. Étapes : réception du BL ou de la LTA, déclaration en douane, vérification et droits et taxes, mainlevée (bon à enlever), enlèvement et livraison.
 
