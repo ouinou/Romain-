@@ -191,3 +191,14 @@ p { margin: 0 0 1em; }
 .villes li { font: 600 .92rem var(--titres); color: var(--encre); padding: 4px 0; }
 .villes li + li::before { content: "→"; color: var(--orange); margin: 0 8px; }
 @media (max-width: 1000px) { .carte-corridor { grid-template-columns: 1fr; } }
+
+/* ---------- Couverture au Tchad ---------- */
+.couverture { margin-top: 56px; }
+.titre-couverture { font-size: 1.3rem; padding-bottom: 14px; border-bottom: 1px solid var(--ligne); margin-bottom: 0; }
+.regions { display: grid; grid-template-columns: repeat(5, 1fr); }
+.region { padding: 22px 20px 6px 0; }
+.region + .region { padding-left: 20px; border-left: 1px solid var(--ligne); }
+.region h3 { font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; color: var(--vert-profond); margin-bottom: 8px; }
+.region p { margin: 0; font-weight: 600; font-size: .98rem; line-height: 1.6; }
+@media (max-width: 1000px) { .regions { grid-template-columns: 1fr 1fr; } .region:nth-child(odd) { padding-left: 0; border-left: 0; } .region:nth-child(even) { padding-left: 20px; border-left: 1px solid var(--ligne); } }
+@media (max-width: 560px) { .regions { grid-template-columns: 1fr; } .region, .region + .region, .region:nth-child(even) { padding: 16px 0 4px; border-left: 0; border-bottom: 1px solid var(--ligne); } }

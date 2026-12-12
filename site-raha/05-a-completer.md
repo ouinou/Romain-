@@ -7,7 +7,7 @@
 - [ ] Adresse e-mail de contact (de préférence au nom de l'entreprise, par exemple contact@…)
 - [ ] Le numéro qui a WhatsApp (et qui répond aux demandes de devis)
 - [ ] Horaires d'ouverture
-- [ ] Villes, régions ou pays desservis par la route
+- [x] Destinations : corridor Douala – N'Djamena et couverture nationale au Tchad (Sud, Centre, Nord-Ouest, Nord, Est)
 - [ ] Types de camions et capacités (plateau, benne, porte-conteneur, citerne… en tonnes)
 - [x] Création : juin 2024, SARL, Douala
 - [ ] Quelques phrases du dirigeant sur l'histoire de l'entreprise

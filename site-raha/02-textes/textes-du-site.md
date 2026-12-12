@@ -24,7 +24,17 @@ Du débarquement au port jusqu'à la livraison, chaque étape est suivie par la 
 
 **RAHA TRANSPORT en bref**
 Installée à Douala, à proximité du port, RAHA TRANSPORT accompagne les entreprises dans l'acheminement de leurs marchandises et dans les formalités qui l'entourent.
-Siège : Bonadibong, Douala · Création : juin 2024 · SARL · Flotte : [À compléter] · Zones desservies : [À compléter]
+Siège : Bonadibong, Douala · Création : juin 2024 · SARL · Flotte : [À compléter] · Zones desservies : Cameroun · Tchad (tout le pays)
+
+**Zones d'intervention : le corridor Douala – N'Djamena**
+Au départ du port de Douala, l'axe routier vers le Tchad passe par Edéa, Yaoundé, Ngaoundéré, Garoua et Maroua, jusqu'au poste-frontière de Kousséri – Nguéli, puis N'Djamena. Au Tchad, RAHA TRANSPORT assure une couverture nationale, des villes du Sud jusqu'au Nord et à l'Est du pays.
+
+**Une couverture nationale au Tchad**
+- Sud : Moundou, Doba, Sarh, Koumra
+- Centre : Mongo, Ati, Oum Hadjer
+- Nord-Ouest : Mao, Bol, Moussoro
+- Nord : Faya-Largeau, Bardaï, Fada
+- Est : Abéché, Biltine, Iriba, Amdjarass
 
 **Nos engagements : Ce sur quoi nos clients peuvent compter**
 01 Sécurité des marchandises : chargement, arrimage et transport réalisés avec soin, de l'enlèvement à la livraison.
@@ -38,7 +48,7 @@ Un projet de transport ou de transit ? Nos équipes vous reçoivent à notre si�
 ## Nos métiers
 Chapeau : Transport routier, transit et import-export : RAHA TRANSPORT prend en charge l'acheminement de vos marchandises et les formalités qui l'accompagnent.
 
-**01 Transport routier** : transport de marchandises par camion au départ de Douala, vers [À compléter]. Enlèvement au port, en entrepôt ou sur site ; conteneurs et marchandises diverses ; matériel et engins [À confirmer] ; livraison au lieu indiqué.
+**01 Transport routier** : transport de marchandises par camion au départ de Douala, par le corridor Douala – N'Djamena, avec une couverture nationale au Tchad (voir la liste des villes). Enlèvement au port, en entrepôt ou sur site ; conteneurs et marchandises diverses ; matériel et engins [À confirmer] ; livraison au lieu indiqué.
 
 **02 Transit et dédouanement** : prise en charge du dossier à l'arrivée au port jusqu'à la sortie, avec une attention aux délais de franchise. Étapes : réception du BL ou de la LTA, déclaration en douane, vérification et droits et taxes, mainlevée (bon à enlever), enlèvement et livraison.
 
