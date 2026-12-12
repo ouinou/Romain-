@@ -78,3 +78,14 @@ Le service choisi détermine l'adresse destinataire. Le site n'a pas de serveur 
 
 ## Mentions légales
 Éditeur, hébergeur [À compléter], données personnelles (aucun cookie de suivi, aucune donnée collectée), propriété des contenus. À faire relire.
+
+## L'entreprise – Équipe de direction
+
+| Responsable | Fonction |
+|---|---|
+| Abakar Ibrahim Kodrey | Directeur Général |
+| Mahamat Nour Idriss Teguil | Directeur Administratif et Financier |
+| Cherif Ahmat Issak | Chargé de mission |
+| Tchozie Abdraman Kodrey | Responsable transit et gestion documentaire |
+| Lamine Yaya | Responsable logistique et transport |
+| Cherif Mahamat | Responsable du suivi des opérations |
