@@ -282,11 +282,28 @@ p { margin: 0 0 1em; }
 .mot-texte .signature span { color: #BFD5C8; font-size: .95rem; }
 @media (max-width: 1000px) { .mot-grille { grid-template-columns: 1fr; gap: 24px; } }
 
-/* Équipe de direction */
-.equipe { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.membre { background: var(--pale); border-top: 4px solid var(--vert); padding: 24px 24px 26px; display: flex; flex-direction: column; gap: 8px; }
-.membre:first-child { border-top-color: var(--orange); }
+/* Organigramme */
+.organigramme { display: flex; flex-direction: column; align-items: center; gap: 34px; }
+.niveau { position: relative; display: flex; justify-content: center; width: 100%; }
+.niveau + .niveau::before { content: ""; position: absolute; top: -34px; left: 50%; width: 2px; height: 34px; background: var(--vert); }
+.noeud { position: relative; background: var(--pale); border-top: 4px solid var(--vert); padding: 18px 22px 20px; width: 100%; max-width: 420px; text-align: center; display: flex; flex-direction: column; gap: 6px; }
+.noeud.dg { background: var(--encre); border-top-color: var(--orange); }
+.noeud.dg .membre-nom { color: var(--blanc); font-size: 1.2rem; }
+.noeud.dg .membre-fonction { color: #FBED04; }
 .membre-nom { font: 700 1.08rem var(--titres); color: var(--encre); }
 .membre-fonction { font-size: .95rem; color: var(--vert-profond); }
-@media (max-width: 900px) { .equipe { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .equipe { grid-template-columns: 1fr; } }
+.branches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-top: 0; }
+.branches::after { content: ""; position: absolute; top: -17px; left: calc((100% - 40px) / 6); right: calc((100% - 40px) / 6); height: 2px; background: var(--vert); }
+.branches .noeud { max-width: none; }
+.branches .noeud::before { content: ""; position: absolute; top: -21px; left: 50%; width: 2px; height: 17px; background: var(--vert); }
+.branches.niveau::before { height: 17px; }
+@media (max-width: 760px) {
+  .branches { grid-template-columns: 1fr; gap: 16px; padding-left: 24px; }
+  .branches.niveau::before { left: 12px; height: 34px; }
+  .branches::after { display: none; }
+  .branches .noeud { text-align: left; }
+  .branches .noeud::before { top: 38px; left: -12px; width: 12px; height: 2px; }
+  .branches .noeud::after { content: ""; position: absolute; top: -20px; bottom: 0; left: -12px; width: 2px; background: var(--vert); }
+  .branches .noeud:first-child::after { top: -4px; }
+  .branches .noeud:last-child::after { bottom: auto; height: 60px; }
+}

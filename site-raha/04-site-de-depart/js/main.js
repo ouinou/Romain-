@@ -17,7 +17,7 @@ window.addEventListener('scroll', surDefilement, { passive: true });
 surDefilement();
 
 // Éléments qui apparaissent quand ils entrent à l'écran
-const cibles = document.querySelectorAll('.entete-section, .metier, .deux-colonnes > *, .engagement, .region, .metier-detail, .bloc, .bandeau-image .conteneur, .titre-couverture, .encadre, .mot-titre, .mot-texte, .types-stage > div, .membre');
+const cibles = document.querySelectorAll('.entete-section, .metier, .deux-colonnes > *, .engagement, .region, .metier-detail, .bloc, .bandeau-image .conteneur, .titre-couverture, .encadre, .mot-titre, .mot-texte, .types-stage > div, .noeud');
 cibles.forEach((el, i) => { el.classList.add('apparait'); el.style.transitionDelay = `${(i % 4) * 80}ms`; });
 if ('IntersectionObserver' in window) {
   const obs = new IntersectionObserver((entrees) => {
