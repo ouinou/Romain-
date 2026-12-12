@@ -23,7 +23,7 @@ a{color:var(--bleu-2)}
 .entete{border-bottom:1px solid var(--bord);background:#fff;position:sticky;top:0;z-index:10}
 .entete .conteneur{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
 .marque{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--texte)}
-.marque img{width:58px;height:58px}
+.marque img{width:62px;height:auto}
 .marque strong{display:block;font-family:var(--serif);font-size:1.05rem;color:var(--bleu);letter-spacing:.02em}
 .marque span{font-size:.8rem;color:var(--gris)}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
@@ -37,7 +37,7 @@ a{color:var(--bleu-2)}
 .heros h1{font-family:var(--serif);font-size:2.3rem;line-height:1.2;margin:0 0 14px}
 .heros p{font-size:1.1rem;opacity:.92;margin:0 0 24px;max-width:560px}
 .devise{display:inline-block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;border-left:3px solid var(--jaune);padding-left:10px;margin-bottom:16px;opacity:.9}
-.heros .embleme{background:#fff;border-radius:50%;padding:14px;width:min(300px,100%);justify-self:center;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.heros .embleme{width:min(250px,100%);justify-self:center;filter:drop-shadow(0 8px 24px rgba(0,0,0,.35))}
 .boutons{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-block;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:600;border:2px solid transparent}
 .btn-jaune{background:var(--jaune);color:var(--bleu)}
