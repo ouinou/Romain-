@@ -24,7 +24,7 @@ Du débarquement au port jusqu'à la livraison, chaque étape est suivie par la 
 
 **RAHA TRANSPORT en bref**
 Installée à Douala, à proximité du port, RAHA TRANSPORT accompagne les entreprises dans l'acheminement de leurs marchandises et dans les formalités qui l'entourent.
-Siège : Bonadibong, Douala · Création : [À compléter] · Flotte : [À compléter] · Zones desservies : [À compléter]
+Siège : Bonadibong, Douala · Création : juin 2024 · SARL · Flotte : [À compléter] · Zones desservies : [À compléter]
 
 **Nos engagements : Ce sur quoi nos clients peuvent compter**
 01 Sécurité des marchandises : chargement, arrimage et transport réalisés avec soin, de l'enlèvement à la livraison.
@@ -47,9 +47,9 @@ Chapeau : Transport routier, transit et import-export : RAHA TRANSPORT prend en 
 *Commerce général : prévu dans le code, masqué (activité non pratiquée).*
 
 ## L'entreprise
-Qui sommes-nous : RAHA TRANSPORT est une entreprise de transport, de transit et d'import-export dont le siège est situé rue Richard Bell, à Bonadibong, Douala. [À compléter avec la direction : création, dirigeant, effectif, flotte, axes desservis.]
+Qui sommes-nous : Créée en juin 2024 à Douala sous la forme d'une société à responsabilité limitée (SARL), RAHA TRANSPORT est une entreprise de transport, de transit et d'import-export. Son siège est situé rue Richard Bell, à Bonadibong. [À compléter avec la direction : dirigeant, effectif, flotte, axes desservis.]
 Nos engagements (les quatre ci-dessus).
-Informations légales : RAHA TRANSPORT · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R · Rue Richard Bell, Bonadibong, Douala.
+Informations légales : RAHA TRANSPORT SARL (société à responsabilité limitée, créée en juin 2024 à Douala) · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R · Rue Richard Bell, Bonadibong, Douala.
 
 ## Contact
 Nos équipes vous reçoivent à notre siège de Douala et répondent à vos demandes par téléphone.

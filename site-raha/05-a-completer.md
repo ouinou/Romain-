@@ -9,7 +9,8 @@
 - [ ] Horaires d'ouverture
 - [ ] Villes, régions ou pays desservis par la route
 - [ ] Types de camions et capacités (plateau, benne, porte-conteneur, citerne… en tonnes)
-- [ ] Année de création, et quelques phrases du dirigeant sur l'histoire de l'entreprise
+- [x] Création : juin 2024, SARL, Douala
+- [ ] Quelques phrases du dirigeant sur l'histoire de l'entreprise
 - [ ] Nom du responsable de la publication (mentions légales)
 - [ ] Les camions ont-ils un traceur GPS ? (pour pouvoir écrire « suivi » sans promettre plus que la réalité)
 - [ ] Clients de référence qu'on peut citer, **avec leur accord écrit**
