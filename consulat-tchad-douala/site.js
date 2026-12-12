@@ -31,3 +31,30 @@
     });
   }
 })();
+
+// Animations : les blocs apparaissent en glissant quand ils entrent à l'écran.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('anim');
+  var cibles = document.querySelectorAll(
+    'section h2, .chapeau, .carte, .carte-actu, .etapes li, .avis, .evenement > h3, .galerie figure, .consul, .infos li, .document > div, .sommaire'
+  );
+  var obs = new IntersectionObserver(function (entrees) {
+    entrees.forEach(function (e) {
+      if (e.isIntersecting) {
+        var el = e.target;
+        el.classList.add('visible'); obs.unobserve(el);
+        // une fois apparu, l'élément réagit au survol sans délai
+        setTimeout(function () { el.style.transitionDelay = ''; }, 1200);
+      }
+    });
+  }, { rootMargin: '0px 0px -40px 0px', threshold: 0.08 });
+  cibles.forEach(function (el, i) {
+    el.classList.add('apparait');
+    // léger décalage entre éléments voisins d'une même grille
+    var rang = Array.prototype.indexOf.call(el.parentNode.children, el);
+    el.style.transitionDelay = Math.min(rang, 5) * 70 + 'ms';
+    obs.observe(el);
+  });
+})();

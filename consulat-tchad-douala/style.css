@@ -178,3 +178,33 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
   .marque > span > span{display:none}
   .marque img{width:48px}
 }
+
+/* ---------- Animations ----------
+   Le contenu reste visible sans JavaScript : les éléments ne sont masqués
+   que lorsque site.js a ajouté la classe « anim » sur <html>. */
+@keyframes monte{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes flotte{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes drapeau{from{background-position:0 0}to{background-position:200% 0}}
+.anim .heros h1,.anim .heros p,.anim .heros .devise,.anim .heros .boutons{animation:monte .8s ease-out both}
+.anim .heros .devise{animation-delay:.05s}
+.anim .heros h1{animation-delay:.15s}
+.anim .heros p{animation-delay:.3s}
+.anim .heros .boutons{animation-delay:.45s}
+.anim .heros .embleme{animation:monte .9s .2s ease-out both,flotte 6s 1.2s ease-in-out infinite}
+.anim .apparait{opacity:0;transform:translateY(24px);transition:opacity .7s ease-out,transform .7s ease-out}
+.anim .apparait.visible{opacity:1;transform:none}
+.drapeau{background-size:200% 100%}
+.carte,.carte-actu,.etapes li{transition:transform .25s ease,box-shadow .25s ease}
+.carte:hover,.carte-actu:hover,.etapes li:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(0,38,100,.12)}
+.galerie figure a{display:block;overflow:hidden;border-radius:6px}
+.galerie img,.carte-actu img{transition:transform .5s ease}
+.galerie figure a:hover img,.carte-actu a:hover img{transform:scale(1.04)}
+.btn{transition:transform .2s ease,box-shadow .2s ease,background-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+@media (prefers-reduced-motion:reduce){
+  .anim .apparait{opacity:1;transform:none;transition:none}
+  .anim .heros *{animation:none!important}
+  .carte:hover,.carte-actu:hover,.etapes li:hover,.btn:hover{transform:none}
+  .galerie figure a:hover img,.carte-actu a:hover img{transform:none}
+}
+.maquette{background:var(--jaune);color:var(--bleu);text-align:center;font-size:.8rem;font-weight:600;padding:5px 12px}
