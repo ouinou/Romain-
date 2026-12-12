@@ -1,0 +1,125 @@
+:root{
+  --bleu:#002664; --bleu-2:#0b3a8a; --jaune:#fecb00; --rouge:#c60c30;
+  --texte:#1c2433; --gris:#5b6475; --fond:#f6f7fa; --bord:#e2e6ee;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--texte);line-height:1.6;background:#fff}
+img{max-width:100%;height:auto}
+a{color:var(--bleu-2)}
+.conteneur{max-width:1120px;margin:0 auto;padding:0 20px}
+.drapeau{height:6px;background:linear-gradient(90deg,var(--bleu) 0 33.3%,var(--jaune) 33.3% 66.6%,var(--rouge) 66.6%)}
+
+/* Barre supérieure */
+.barre-haut{background:var(--bleu);color:#fff;font-size:.85rem}
+.barre-haut .conteneur{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+.barre-haut a{color:#fff;text-decoration:none}
+.langues button{background:none;border:1px solid rgba(255,255,255,.5);color:#fff;padding:2px 10px;cursor:pointer;font:inherit;border-radius:3px}
+.langues button[aria-pressed="true"]{background:#fff;color:var(--bleu);font-weight:600}
+
+/* En-tête */
+.entete{border-bottom:1px solid var(--bord);background:#fff;position:sticky;top:0;z-index:10}
+.entete .conteneur{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--texte)}
+.marque img{width:58px;height:58px}
+.marque strong{display:block;font-family:var(--serif);font-size:1.05rem;color:var(--bleu);letter-spacing:.02em}
+.marque span{font-size:.8rem;color:var(--gris)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+.nav a{display:block;padding:8px 12px;text-decoration:none;color:var(--texte);font-weight:500;border-radius:4px}
+.nav a:hover,.nav a[aria-current="page"]{background:var(--fond);color:var(--bleu)}
+.menu-bouton{display:none;background:none;border:1px solid var(--bord);padding:8px 12px;border-radius:4px;font:inherit;cursor:pointer}
+
+/* Bandeau d'accueil */
+.heros{background:linear-gradient(135deg,var(--bleu) 0%,var(--bleu-2) 100%);color:#fff;padding:64px 0 56px}
+.heros .conteneur{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.heros h1{font-family:var(--serif);font-size:2.3rem;line-height:1.2;margin:0 0 14px}
+.heros p{font-size:1.1rem;opacity:.92;margin:0 0 24px;max-width:560px}
+.devise{display:inline-block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;border-left:3px solid var(--jaune);padding-left:10px;margin-bottom:16px;opacity:.9}
+.heros .embleme{background:#fff;border-radius:50%;padding:14px;width:min(300px,100%);justify-self:center;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.boutons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:600;border:2px solid transparent}
+.btn-jaune{background:var(--jaune);color:var(--bleu)}
+.btn-contour{border-color:#fff;color:#fff}
+.btn-bleu{background:var(--bleu);color:#fff}
+
+/* Sections */
+section{padding:56px 0}
+.fond-gris{background:var(--fond)}
+h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
+.chapeau{color:var(--gris);margin:0 0 32px;max-width:720px}
+.titre-filet::after{content:"";display:block;width:56px;height:3px;background:var(--rouge);margin-top:10px}
+
+/* Avis */
+.avis{border-left:5px solid var(--rouge);background:#fff;border-radius:4px;padding:24px 28px;box-shadow:0 2px 12px rgba(0,38,100,.07)}
+.avis .meta{font-size:.85rem;color:var(--gris);margin-bottom:6px}
+.avis h3{font-family:var(--serif);color:var(--bleu);margin:0 0 10px;font-size:1.3rem}
+.etiquette{display:inline-block;background:var(--jaune);color:var(--bleu);font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:3px;text-transform:uppercase;letter-spacing:.05em;margin-right:8px}
+
+/* Cartes services */
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.carte{background:#fff;border:1px solid var(--bord);border-radius:6px;padding:22px;border-top:4px solid var(--bleu)}
+.carte:nth-child(3n+2){border-top-color:var(--jaune)}
+.carte:nth-child(3n){border-top-color:var(--rouge)}
+.carte h3{margin:0 0 8px;color:var(--bleu);font-size:1.1rem}
+.carte p{margin:0;color:var(--gris);font-size:.95rem}
+.carte svg{width:34px;height:34px;color:var(--bleu);margin-bottom:10px}
+
+/* Étapes passeport */
+.etapes{counter-reset:e;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.etapes li{counter-increment:e;background:#fff;border:1px solid var(--bord);border-radius:6px;padding:22px 22px 22px 70px;position:relative}
+.etapes li::before{content:counter(e);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-weight:700}
+.etapes strong{display:block;color:var(--bleu);margin-bottom:4px}
+
+/* Consul */
+.consul{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center}
+.portrait{width:200px;height:240px;background:var(--fond);border:1px solid var(--bord);border-radius:6px;display:grid;place-items:center;color:var(--gris);font-size:.85rem;text-align:center;padding:12px}
+.consul h3{font-family:var(--serif);font-size:1.5rem;margin:0;color:var(--bleu)}
+.consul .fonction{color:var(--rouge);font-weight:600;margin:4px 0 14px}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:32px}
+.infos{list-style:none;padding:0;margin:0}
+.infos li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--bord)}
+.infos svg{flex:0 0 22px;width:22px;height:22px;color:var(--rouge);margin-top:3px}
+.infos b{display:block;color:var(--bleu)}
+.carte-plan{border:1px solid var(--bord);border-radius:6px;overflow:hidden;min-height:320px}
+.carte-plan iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+/* Page communiqué */
+.fil{font-size:.85rem;color:var(--gris);padding:18px 0 0}
+.fil a{color:var(--gris)}
+.document{max-width:780px}
+.document .meta{color:var(--gris);font-size:.9rem;margin-bottom:24px}
+.document p{text-align:justify}
+.signature{margin-top:28px;text-align:right}
+.signature b{color:var(--bleu)}
+.original{margin-top:40px;border:1px solid var(--bord);border-radius:6px;padding:16px;background:var(--fond)}
+.original img{display:block;margin:12px auto 0;border:1px solid var(--bord);max-width:520px;width:100%}
+.note{font-size:.85rem;color:var(--gris);font-style:italic}
+
+/* Pied de page */
+.pied{background:#0d1a33;color:#c9d1e0;padding:40px 0 20px;font-size:.9rem}
+.pied .conteneur{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+.pied h4{color:#fff;margin:0 0 10px;font-size:1rem}
+.pied a{color:#c9d1e0;text-decoration:none}
+.pied ul{list-style:none;padding:0;margin:0}
+.pied li{margin-bottom:6px}
+.pied .bas{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;margin-top:8px;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+
+@media (max-width:860px){
+  .heros .conteneur,.contact,.consul,.pied .conteneur{grid-template-columns:1fr}
+  .heros .embleme{width:200px}
+  .heros h1{font-size:1.8rem}
+  .menu-bouton{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--bord)}
+  .nav.ouvert{display:block}
+  .nav ul{flex-direction:column;padding:8px 20px}
+  .entete .conteneur{position:relative}
+  .portrait{margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
