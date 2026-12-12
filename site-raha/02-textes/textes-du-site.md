@@ -3,7 +3,7 @@
 Les textes ci-dessous sont ceux du site de départ (`04-site-de-depart/`). `[À compléter]` = information à fournir par RAHA.
 
 ## Bandeau d'information (haut de page)
-Siège : Bonadibong, Douala · Cameroun — Standard : +237 695 18 88 87
+Siège : Bonadibong, Douala · Cameroun — Standard : +237 695 18 88 87 — info@rahatransportt.com
 
 ## Menu
 Accueil · L'entreprise · Nos métiers (Transport routier, Transit et dédouanement, Import / Export) · Nos engagements · Contact
@@ -43,7 +43,7 @@ Au départ du port de Douala, l'axe routier vers le Tchad passe par Edéa, Yaoun
 04 Proximité : une équipe basée à Douala, un interlocuteur identifié pour chaque dossier.
 
 **Bandeau contact**
-Un projet de transport ou de transit ? Nos équipes vous reçoivent à notre siège de Bonadibong et répondent à vos demandes par téléphone. Lien : Nous contacter
+Un projet de transport ou de transit ? Nos équipes vous reçoivent à notre siège de Bonadibong et répondent à vos demandes par téléphone et par e-mail. Lien : Nous contacter
 
 ## Nos métiers
 Chapeau : Transport routier, transit et import-export : RAHA TRANSPORT prend en charge l'acheminement de vos marchandises et les formalités qui l'accompagnent.
@@ -62,8 +62,8 @@ Nos engagements (les quatre ci-dessus).
 Informations légales : RAHA TRANSPORT SARL (société à responsabilité limitée, créée en juin 2024 à Douala) · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R · Rue Richard Bell, Bonadibong, Douala.
 
 ## Contact
-Nos équipes vous reçoivent à notre siège de Douala et répondent à vos demandes par téléphone.
-Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : [À compléter] · E-mail : [À compléter] · Plan d'accès : après création de la fiche Google Maps.
+Nos équipes vous reçoivent à notre siège de Douala et répondent à vos demandes par téléphone et par e-mail.
+Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : [À compléter] · E-mail : Direction direction@rahatransportt.com, Informations générales info@rahatransportt.com, Service commercial commercial@rahatransportt.com, Logistique logistique@rahatransportt.com · Plan d'accès : après création de la fiche Google Maps.
 
 ## Mentions légales
 Éditeur, hébergeur [À compléter], données personnelles (aucun cookie de suivi, aucune donnée collectée), propriété des contenus. À faire relire.

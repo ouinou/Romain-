@@ -202,3 +202,7 @@ p { margin: 0 0 1em; }
 .region p { margin: 0; font-weight: 600; font-size: .98rem; line-height: 1.6; }
 @media (max-width: 1000px) { .regions { grid-template-columns: 1fr 1fr; } .region:nth-child(odd) { padding-left: 0; border-left: 0; } .region:nth-child(even) { padding-left: 20px; border-left: 1px solid var(--ligne); } }
 @media (max-width: 560px) { .regions { grid-template-columns: 1fr; } .region, .region + .region, .region:nth-child(even) { padding: 16px 0 4px; border-left: 0; border-bottom: 1px solid var(--ligne); } }
+
+.bloc .mail { margin-bottom: .7em; }
+.bloc .mail span { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--encre-douce); }
+.bloc .mail a { word-break: break-all; }

@@ -4,7 +4,7 @@
 
 ## Informations
 
-- [ ] Adresse e-mail de contact (de préférence au nom de l'entreprise, par exemple contact@…)
+- [x] Adresses e-mail : direction@, info@, commercial@, logistique@rahatransportt.com
 - [ ] Le numéro qui a WhatsApp (et qui répond aux demandes de devis)
 - [ ] Horaires d'ouverture
 - [x] Destinations : corridor Douala – N'Djamena et couverture nationale au Tchad (Sud, Centre, Nord-Ouest, Nord, Est)
@@ -38,4 +38,4 @@
 ## Comptes à créer
 
 - [ ] Fiche Google Business Profile (Google Maps) : voir `06-referencement-et-mise-en-ligne.md`
-- [ ] Nom de domaine (par exemple rahatransport.cm ou raha-transport.com) : vérifier qu'il est libre
+- [x] Nom de domaine : rahatransportt.com (avec deux « t »)

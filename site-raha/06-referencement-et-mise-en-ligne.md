@@ -19,7 +19,7 @@ Pour une entreprise de transport à Douala, la plupart des demandes viendront de
 
 ## Nom de domaine et hébergement
 
-- **Domaine** : en `.cm` (géré par l'ANTIC, via un bureau d'enregistrement agréé), ou en `.com`. Vérifier la disponibilité et les tarifs actuels.
+- **Domaine** : rahatransportt.com (déjà utilisé pour les e-mails). Le site de départ déclare déjà cette adresse (balises canonical et og:url).
 - **Hébergement** : le site de départ est fait de fichiers HTML simples, sans base de données. Il peut être hébergé gratuitement ou à très bas coût (Netlify, Vercel, GitHub Pages, ou l'hébergeur du domaine). Si le design final de Design Arena reste en HTML/CSS, même chose.
 - **HTTPS** : obligatoire (cadenas). Gratuit chez les hébergeurs cités.
 
