@@ -150,3 +150,4 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 @media (max-width:860px){.cadre-portrait{margin:0 auto}}
 .nomination{font-size:.9rem;color:var(--gris);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--jaune)}
 .galerie .paysage img{aspect-ratio:16/9;object-position:center 30%}
+.evenement > div[data-l]{max-width:760px}
