@@ -1,4 +1,6 @@
-# Site web RAHA TRANSPORT : dossier de préparation
+# Site institutionnel RAHA TRANSPORT : dossier de préparation
+
+*Version institutionnelle (12/12/2026) : site d'entreprise sobre, sans bouton de devis ni logos WhatsApp, structure inspirée des grands groupes logistiques.*
 
 Ce dossier contient tout ce qu'il faut pour concevoir le site de RAHA TRANSPORT sur Design Arena : textes, charte, logos, structure des pages. Il contient aussi un site de départ qui fonctionne déjà.
 
@@ -6,10 +8,10 @@ Ce dossier contient tout ce qu'il faut pour concevoir le site de RAHA TRANSPORT 
 
 | Dossier | Ce qu'il contient | À quoi ça sert |
 |---|---|---|
-| `01-brief-design-arena/` | Le brief général et une consigne par page, prêts à copier-coller | À coller dans Design Arena |
-| `02-textes/` | Les textes de chaque page, en français | Le contenu à mettre dans le design (ne pas laisser l'IA inventer) |
+| `01-brief-design-arena/` | Le prompt court et les principes du site institutionnel | À coller dans Design Arena |
+| `02-textes/` | Les textes de toutes les pages, en un fichier | Le contenu à mettre dans le design (ne pas laisser l'IA inventer) |
 | `03-charte/` | Couleurs, typographies, logos, facture de référence | Garder l'identité RAHA |
-| `04-site-de-depart/` | Un site HTML/CSS complet (5 pages), responsive | Base de travail, ou version à mettre en ligne en attendant |
+| `04-site-de-depart/` | Le site institutionnel HTML/CSS (5 pages : Accueil, L'entreprise, Nos métiers, Contact, Mentions légales) | Base de travail, ou version à mettre en ligne |
 | `05-a-completer.md` | La liste de ce que RAHA doit fournir | À faire remplir par RAHA |
 | `06-referencement-et-mise-en-ligne.md` | Référencement Google, nom de domaine, hébergement | Pour la mise en ligne |
 

@@ -1,0 +1,59 @@
+# Textes du site (version institutionnelle)
+
+Les textes ci-dessous sont ceux du site de départ (`04-site-de-depart/`). `[À compléter]` = information à fournir par RAHA.
+
+## Bandeau d'information (haut de page)
+Siège : Bonadibong, Douala · Cameroun — Standard : +237 695 18 88 87
+
+## Menu
+Accueil · L'entreprise · Nos métiers (Transport routier, Transit et dédouanement, Import / Export) · Nos engagements · Contact
+
+## Accueil
+
+**Visuel d'accueil**
+Surtitre : Transport · Transit · Import · Export
+Titre : Acheminer vos marchandises depuis le port de Douala
+Texte : RAHA TRANSPORT assure le transport routier, le transit et l'accompagnement des opérations d'import-export de ses clients, du port jusqu'à destination.
+Lien : Découvrir nos métiers
+
+**Nos métiers : Trois métiers, une même chaîne**
+Du débarquement au port jusqu'à la livraison, chaque étape est suivie par la même équipe.
+- Transport routier : Transport de marchandises par camion au départ de Douala : conteneurs, marchandises diverses, matériel.
+- Transit et dédouanement : Suivi des BL, déclarations en douane, mainlevée et enlèvement au port de Douala.
+- Import / Export : Organisation de l'acheminement des marchandises à l'entrée et à la sortie du Cameroun.
+
+**RAHA TRANSPORT en bref**
+Installée à Douala, à proximité du port, RAHA TRANSPORT accompagne les entreprises dans l'acheminement de leurs marchandises et dans les formalités qui l'entourent.
+Siège : Bonadibong, Douala · Création : [À compléter] · Flotte : [À compléter] · Zones desservies : [À compléter]
+
+**Nos engagements : Ce sur quoi nos clients peuvent compter**
+01 Sécurité des marchandises : chargement, arrimage et transport réalisés avec soin, de l'enlèvement à la livraison.
+02 Conformité : documents de transport, de transit et de douane tenus en règle, factures détaillées.
+03 Respect des échéances : suivi des arrivées de navires, des délais de franchise et des dates de livraison.
+04 Proximité : une équipe basée à Douala, un interlocuteur identifié pour chaque dossier.
+
+**Bandeau contact**
+Un projet de transport ou de transit ? Nos équipes vous reçoivent à notre siège de Bonadibong et répondent à vos demandes par téléphone. Lien : Nous contacter
+
+## Nos métiers
+Chapeau : Transport routier, transit et import-export : RAHA TRANSPORT prend en charge l'acheminement de vos marchandises et les formalités qui l'accompagnent.
+
+**01 Transport routier** : transport de marchandises par camion au départ de Douala, vers [À compléter]. Enlèvement au port, en entrepôt ou sur site ; conteneurs et marchandises diverses ; matériel et engins [À confirmer] ; livraison au lieu indiqué.
+
+**02 Transit et dédouanement** : prise en charge du dossier à l'arrivée au port jusqu'à la sortie, avec une attention aux délais de franchise. Étapes : réception du BL ou de la LTA, déclaration en douane, vérification et droits et taxes, mainlevée (bon à enlever), enlèvement et livraison.
+
+**03 Import / Export** : acheminement entre le port de Douala et les sites des clients, à l'import comme à l'export ; coordination avec les transporteurs maritimes et aériens ; formalités ; pré- et post-acheminement routier.
+
+*Commerce général : prévu dans le code, masqué (activité non pratiquée).*
+
+## L'entreprise
+Qui sommes-nous : RAHA TRANSPORT est une entreprise de transport, de transit et d'import-export dont le siège est situé rue Richard Bell, à Bonadibong, Douala. [À compléter avec la direction : création, dirigeant, effectif, flotte, axes desservis.]
+Nos engagements (les quatre ci-dessus).
+Informations légales : RAHA TRANSPORT · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R · Rue Richard Bell, Bonadibong, Douala.
+
+## Contact
+Nos équipes vous reçoivent à notre siège de Douala et répondent à vos demandes par téléphone.
+Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : [À compléter] · E-mail : [À compléter] · Plan d'accès : après création de la fiche Google Maps.
+
+## Mentions légales
+Éditeur, hébergeur [À compléter], données personnelles (aucun cookie de suivi, aucune donnée collectée), propriété des contenus. À faire relire.

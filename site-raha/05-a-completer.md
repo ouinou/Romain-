@@ -15,6 +15,11 @@
 - [ ] Clients de référence qu'on peut citer, **avec leur accord écrit**
 - [ ] Le commerce général : on le montre sur le site ou pas ?
 
+## Partenaire Maersk
+
+- [ ] Accord écrit de Maersk (ou contrat de partenariat qui l'autorise) pour faire apparaître sa marque sur le site de RAHA. Les grandes marques encadrent l'usage de leur logo par leurs partenaires.
+- [ ] Si l'accord est donné : logo officiel fourni par Maersk, pour une éventuelle rubrique « Partenaires ».
+
 ## Logo
 
 - [ ] Version vectorielle (SVG, PDF ou AI) ou PNG à fond transparent, auprès de la personne qui l'a créé

@@ -1,54 +1,32 @@
-# Brief général : site de RAHA TRANSPORT
+# Brief : site institutionnel de RAHA TRANSPORT
 
-## Consigne à copier dans Design Arena
+## Prompt court (à copier dans Design Arena)
 
 ```
-Conçois le site vitrine d'une entreprise camerounaise de transport de marchandises, de transit et d'import-export basée à Douala : RAHA TRANSPORT.
+Crée le site institutionnel de RAHA TRANSPORT, entreprise de transport routier, transit et import-export installée à Douala (Cameroun), près du port. Un site d'entreprise sobre et crédible, pas une page commerciale : pas de bouton « devis » dans le menu, pas de logos WhatsApp, pas de formulaire en page d'accueil.
 
-Objectif du site : qu'un chargeur, un importateur ou une entreprise qui a des marchandises à déplacer comprenne en 10 secondes ce que fait RAHA, lui fasse confiance et l'appelle ou lui écrive sur WhatsApp pour un devis. Le site n'est pas une boutique en ligne.
+Structure inspirée des grands groupes logistiques : petit bandeau d'information en haut (siège, standard), menu Accueil / L'entreprise / Nos métiers (avec sous-menu) / Nos engagements / Contact, grand visuel d'accueil avec un titre et un seul lien « Découvrir nos métiers », trois cartes métiers avec photo (Transport routier, Transit et dédouanement, Import / Export), un bloc « RAHA TRANSPORT en bref », quatre engagements numérotés, un bandeau sobre vers la page Contact, pied de page en colonnes.
 
-Public : responsables logistiques et dirigeants de PME et d'industries au Cameroun, importateurs qui passent par le port de Douala. Beaucoup consultent le site sur téléphone, avec une connexion parfois lente.
+Couleurs du logo : vert #379A4B, orange #F47821 (fins traits et soulignés), jaune #FBED04 (petite touche), vert foncé #123F32 pour les fonds sombres et le texte. Vague verte-jaune-orange au-dessus du pied de page. Polices Montserrat et Inter. Photos de camions fournies.
 
-Identité visuelle (à respecter strictement) :
-- Logo fourni : mot « Raha » en blanc sur fond vert, avec une vague orange au-dessus et le mot TRANSPORT en dessous.
-- Couleurs : vert #379A4B (principal), vert profond #2C7F3D (fonds qui portent du texte blanc), orange #F47821 (boutons d'appel, avec texte vert foncé #123F32 et non blanc), jaune #FBED04 (petite touche seulement, jamais pour du texte), vert foncé #123F32 (texte, pied de page), blanc.
-- Élément signature : la vague verte, jaune et orange du bas de leur facture (image fournie). L'utiliser en séparateur de sections ou en pied de page, pas partout.
-- Ton : sérieux, solide, proche. Une entreprise de terrain, pas une start-up. Pas de dégradés violets, pas d'effet « tech », pas de glassmorphism.
-- Typographies : titres en Montserrat (gras), texte en Inter. Taille de texte confortable (17 px minimum sur téléphone).
-
-Pages : Accueil, Services, À propos, Contact, Mentions légales.
-
-Accueil, dans cet ordre :
-1. En-tête : logo à gauche, menu (Accueil, Services, À propos, Contact), bouton orange « Demander un devis ».
-2. Bandeau principal : titre « Transport, transit et import-export depuis Douala », une phrase d'explication, deux boutons : « Appeler » (orange) et « WhatsApp » (vert). Place pour une vraie photo de camion RAHA (prévoir un emplacement, ne pas mettre de photo d'illustration avec des camions d'une autre marque).
-3. Trois services en cartes : Transport routier, Transit et dédouanement, Import / Export.
-4. « Comment ça se passe » : 4 étapes numérotées (demande de devis, prise en charge, transport suivi, livraison et facture).
-5. Pourquoi RAHA : 4 engagements courts.
-6. Bandeau d'appel : « Une marchandise à déplacer ? » avec les numéros de téléphone en grand.
-7. Pied de page vert foncé avec la vague, l'adresse, les téléphones, le RCCM.
-
-Contraintes :
-- Mobile d'abord. Le bouton d'appel et WhatsApp doivent rester accessibles en bas d'écran sur téléphone.
-- Contraste suffisant (WCAG AA) : pas de texte blanc sur l'orange ni sur le jaune (illisible), pas de paragraphe blanc sur le vert clair #379A4B (utiliser #2C7F3D), pas de texte orange sur blanc.
-- N'invente aucun chiffre (années d'expérience, nombre de camions, de clients, de tonnes). Utilise uniquement les textes fournis ; là où une information manque, mets [À COMPLÉTER].
-- Code : HTML/CSS (et Tailwind si tu veux), sans framework lourd, pages légères.
+Adresse : rue Richard Bell, Bonadibong, Douala. Téléphones : 695 18 88 87, 696 69 34 06, 656 98 17 08. N'invente aucun chiffre, aucun client, aucun avis.
 ```
 
-## Textes à fournir avec la consigne
+Joindre : `03-charte/logos/logo-raha.png` et les visuels `03-charte/visuel-*.jpg`.
 
-Coller ensuite le contenu de `02-textes/01-accueil.md`. Pour les autres pages, utiliser les consignes de `pages/`.
+## Principes
 
-## Éléments à joindre
-
-- `03-charte/logos/logo-raha.png` (logo complet, 897 × 652 px)
-- `03-charte/reference-facture-raha.webp` (pour la vague et les couleurs)
-
-## Comment juger les propositions
-
-| Critère | Question à se poser |
+| Oui | Non |
 |---|---|
-| Identité | Est-ce qu'on reconnaît RAHA (logo net, bonnes couleurs, vague) ? |
-| Clarté | Comprend-on l'activité sans faire défiler ? |
-| Contact | Le bouton d'appel et WhatsApp se trouvent-ils en moins de 2 secondes sur téléphone ? |
-| Vérité | Y a-t-il des chiffres ou des témoignages inventés ? Si oui, les retirer. |
-| Poids | Les images sont-elles légères ? (connexion mobile) |
+| Ton d'entreprise : « RAHA TRANSPORT assure… », « nos équipes » | Ton de vendeur : « Demandez vite votre devis ! » |
+| Contact dans le bandeau du haut, le pied de page et la page Contact | Boutons d'appel et WhatsApp sur chaque écran |
+| Grandes photos, beaucoup d'espace, lignes fines | Cartes colorées, badges, promotions |
+| Informations vérifiables (siège, RCCM) | Chiffres inventés (« 20 ans », « 500 clients ») |
+
+## Les visuels
+
+Les photos de camions fournies sont des **visuels d'illustration** (générés). À savoir :
+
+- les conteneurs MAERSK sont conservés : Maersk est présenté par RAHA comme partenaire officiel. Avant publication, obtenir l'accord écrit de Maersk pour l'usage de sa marque sur le site (voir `05-a-completer.md`) ;
+- le texte déformé sur l'engin (« MAERS Centenaire », erreur de l'IA) a été effacé ;
+- à terme, les remplacer par de vraies photos de la flotte RAHA.
