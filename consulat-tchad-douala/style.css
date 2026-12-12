@@ -151,3 +151,6 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 .nomination{font-size:.9rem;color:var(--gris);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--jaune)}
 .galerie .paysage img{aspect-ratio:16/9;object-position:center 30%}
 .evenement > div[data-l]{max-width:760px}
+.galerie.trois{grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.galerie.trois{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.galerie.trois{grid-template-columns:1fr}}
