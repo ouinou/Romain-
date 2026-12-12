@@ -62,6 +62,7 @@
       <label for="email"><span>E-mail <b class="obligatoire" aria-hidden="true">*</b></span><input id="email" name="email" type="email" required autocomplete="email" maxlength="160"></label>
       <label class="large" for="objet"><span>Objet <b class="obligatoire" aria-hidden="true">*</b></span><input id="objet" name="objet" required maxlength="150"></label>
       <label class="large" for="message"><span>Message <b class="obligatoire" aria-hidden="true">*</b></span><textarea id="message" name="message" rows="6" required maxlength="3000"></textarea></label>
+      <label class="piege" aria-hidden="true">Ne pas remplir<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
       <p class="erreur large" role="alert" hidden></p>
       <div class="large actions-form"><button class="btn-envoyer" type="submit">Envoyer le message</button><span class="note">Les champs marqués <b class="obligatoire">*</b> sont obligatoires.</span></div>
       <div class="confirmation large" role="status" hidden></div>
@@ -83,6 +84,6 @@
   </div>
   <div class="mentions"><div class="conteneur"><span>© <span data-annee>2026</span> RAHA TRANSPORT SARL · RCCM CM-DLA-02-2024-B12-00521 · N° contribuable M062417047737R</span><a href="mentions-legales.html">Mentions légales</a></div></div>
 </footer>
-<script src="js/main.js" defer></script>
+<script src="js/formspree.js" defer></script><script src="js/main.js" defer></script>
 </body>
 </html>

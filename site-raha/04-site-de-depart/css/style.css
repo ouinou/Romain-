@@ -257,3 +257,5 @@ p { margin: 0 0 1em; }
 .confirmation p { margin: 0 0 .4em; }
 @media (max-width: 1000px) { .contact-formulaire { grid-template-columns: 1fr; gap: 32px; } }
 @media (max-width: 600px) { .formulaire { grid-template-columns: 1fr; padding: 22px; } }
+.piege { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+.btn-envoyer:disabled { opacity: .7; cursor: wait; }

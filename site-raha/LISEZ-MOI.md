@@ -14,6 +14,7 @@ Ce dossier contient tout ce qu'il faut pour concevoir le site de RAHA TRANSPORT 
 | `04-site-de-depart/` | Le site institutionnel HTML/CSS (5 pages : Accueil, L'entreprise, Nos métiers, Contact, Mentions légales) | Base de travail, ou version à mettre en ligne |
 | `05-a-completer.md` | La liste de ce que RAHA doit fournir | À faire remplir par RAHA |
 | `06-referencement-et-mise-en-ligne.md` | Référencement Google, nom de domaine, hébergement | Pour la mise en ligne |
+| `07-formulaire-formspree.md` | Mise en place de l'envoi direct du formulaire de contact (Formspree) | À faire avant la mise en ligne |
 
 ## Comment travailler sur Design Arena
 
