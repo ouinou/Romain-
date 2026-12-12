@@ -145,3 +145,6 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 .galerie figcaption{font-size:.88rem;color:var(--gris);margin-top:6px}
 .evenement:last-child .galerie{grid-template-columns:minmax(0,560px)}
 @media (max-width:640px){.galerie{grid-template-columns:1fr}}
+.cadre-portrait{margin:0;width:200px}
+.cadre-portrait figcaption{font-size:.72rem;color:var(--gris);margin-top:8px;line-height:1.35}
+@media (max-width:860px){.cadre-portrait{margin:0 auto}}
