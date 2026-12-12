@@ -155,3 +155,26 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 @media (max-width:860px){.galerie.trois{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.galerie.trois{grid-template-columns:1fr}}
 .galerie .portrait-photo img{object-position:center 20%}
+/* Aperçu des actualités sur l'accueil */
+.grille-actu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.carte-actu{background:#fff;border:1px solid var(--bord);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.carte-actu img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.corps-actu{padding:18px 20px 20px}
+.corps-actu h3{font-family:var(--serif);font-size:1.12rem;margin:0 0 4px;line-height:1.3}
+.corps-actu h3 a{color:var(--bleu);text-decoration:none}
+.corps-actu h3 a:hover{text-decoration:underline}
+.corps-actu .meta{color:var(--rouge);font-weight:600;font-size:.85rem;margin:0 0 8px}
+.corps-actu p{font-size:.93rem;color:var(--gris);margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.corps-actu p.meta{display:block}
+@media (max-width:860px){.grille-actu{grid-template-columns:1fr}}
+/* Sommaire de la page Actualités */
+.sommaire{background:var(--fond);border-radius:6px;padding:14px 20px;margin:24px 0 8px}
+.sommaire ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 24px}
+.sommaire a{text-decoration:none;font-weight:500}
+.sommaire small{color:var(--gris);margin-left:6px}
+.evenement{scroll-margin-top:90px}
+@media (max-width:600px){
+  .marque strong{white-space:normal;font-size:.95rem}
+  .marque > span > span{display:none}
+  .marque img{width:48px}
+}

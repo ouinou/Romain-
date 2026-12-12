@@ -9,6 +9,7 @@ import pathlib, re
 ICI = pathlib.Path(__file__).parent
 TITRES = {
     "urgences.html": "Urgences consulaires",
+    "actualites.html": "Actualités",
     "communiques/0037-cgtd-2026.html": "Communiqué N° 0037/CGTD/2026 – Retrait des passeports biométriques",
 }
 accueil = (ICI / "index.html").read_text(encoding="utf-8")
