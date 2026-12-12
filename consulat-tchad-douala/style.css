@@ -74,7 +74,7 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 
 /* Consul */
 .consul{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center}
-.portrait{width:200px;height:240px;background:var(--fond);border:1px solid var(--bord);border-radius:6px;display:grid;place-items:center;color:var(--gris);font-size:.85rem;text-align:center;padding:12px}
+.portrait{width:200px;height:240px;object-fit:cover;object-position:center top;border-radius:6px;border-bottom:4px solid var(--jaune);box-shadow:0 6px 20px rgba(0,38,100,.15)}
 .consul h3{font-family:var(--serif);font-size:1.5rem;margin:0;color:var(--bleu)}
 .consul .fonction{color:var(--rouge);font-weight:600;margin:4px 0 14px}
 
