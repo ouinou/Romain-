@@ -4,7 +4,8 @@
 
 ## Informations
 
-- [x] Adresses e-mail : direction@, info@, commercial@, logistique@rahatransportt.com
+- [x] Adresses e-mail : direction@, info@, daf@, logistique@rahatransportt.com
+- [ ] Option : service d'envoi de formulaire (par exemple Formspree ou l'outil de l'hébergeur) pour recevoir les messages sans passer par la messagerie du visiteur
 - [ ] Le numéro qui a WhatsApp (et qui répond aux demandes de devis)
 - [ ] Horaires d'ouverture
 - [x] Destinations : corridor Douala – N'Djamena et couverture nationale au Tchad (Sud, Centre, Nord-Ouest, Nord, Est)

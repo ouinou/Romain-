@@ -232,3 +232,28 @@ p { margin: 0 0 1em; }
 .entete { transition: box-shadow .2s; }
 .entete.defile { box-shadow: 0 6px 20px rgba(18,63,50,.10); }
 @media (max-width: 800px) { .sous-menu { opacity: 1 !important; visibility: visible !important; transform: none !important; } }
+
+/* ---------- Formulaire de contact ---------- */
+.contact-formulaire { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; margin-top: 64px; padding-top: 56px; border-top: 1px solid var(--ligne); align-items: start; }
+.intro-form p { color: var(--encre-douce); }
+.services-liste { list-style: none; padding: 0; margin: 24px 0 0; border-top: 1px solid var(--ligne); }
+.services-liste li { padding: 12px 0; border-bottom: 1px solid var(--ligne); display: flex; flex-direction: column; }
+.services-liste strong { font-family: var(--titres); font-size: .98rem; }
+.services-liste span { color: var(--encre-douce); font-size: .92rem; word-break: break-all; }
+.formulaire { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; background: var(--pale); border-top: 4px solid var(--vert); padding: 32px; }
+.formulaire label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .95rem; min-width: 0; }
+.formulaire .large { grid-column: 1 / -1; }
+.formulaire input, .formulaire select, .formulaire textarea { font: inherit; font-weight: 400; color: var(--encre); background: var(--blanc); border: 1px solid #B9CFC0; border-radius: 0; padding: 12px 14px; width: 100%; }
+.formulaire select { font-weight: 600; }
+.formulaire input:focus, .formulaire select:focus, .formulaire textarea:focus { outline: none; border-color: var(--vert-profond); box-shadow: 0 0 0 3px rgba(55,154,75,.18); }
+.formulaire [aria-invalid="true"] { border-color: #B42318; }
+.obligatoire { color: #C2410C; font-weight: 700; }
+.actions-form { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.btn-envoyer { font: 700 1rem var(--titres); color: var(--blanc); background: var(--vert-profond); border: 0; padding: 14px 28px; cursor: pointer; transition: background .15s; }
+.btn-envoyer:hover { background: var(--encre); }
+.note { font-size: .88rem; color: var(--encre-douce); }
+.erreur { color: #B42318; font-weight: 600; margin: 0; }
+.confirmation { background: var(--blanc); border-left: 4px solid var(--vert); padding: 16px 18px; }
+.confirmation p { margin: 0 0 .4em; }
+@media (max-width: 1000px) { .contact-formulaire { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 600px) { .formulaire { grid-template-columns: 1fr; padding: 22px; } }

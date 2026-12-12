@@ -29,3 +29,48 @@ if ('IntersectionObserver' in window) {
 }
 
 document.querySelectorAll('[data-annee]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+// Formulaire de contact : le service choisi décide de l'adresse destinataire.
+// Le site n'a pas de serveur : la messagerie du visiteur s'ouvre avec le message prêt à partir.
+const form = document.getElementById('contact');
+if (form) {
+  const domaine = form.dataset.domaine;
+  const erreur = form.querySelector('.erreur');
+  const confirmation = form.querySelector('.confirmation');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    confirmation.hidden = true;
+    const champs = [...form.querySelectorAll('[required]')];
+    champs.forEach((c) => c.setAttribute('aria-invalid', String(!c.checkValidity())));
+    const invalide = champs.find((c) => !c.checkValidity());
+    if (invalide) {
+      erreur.hidden = false;
+      erreur.textContent = invalide.id === 'service'
+        ? 'Choisissez le service concerné par votre demande.'
+        : 'Merci de remplir les champs obligatoires (adresse e-mail valide).';
+      invalide.focus();
+      return;
+    }
+    erreur.hidden = true;
+    const v = (n) => form.elements[n].value.trim();
+    const service = form.elements.service;
+    const adresse = `${service.value}@${domaine}`;
+    const libelle = service.options[service.selectedIndex].text;
+    const corps = [
+      `Service : ${libelle}`, '',
+      v('message'), '',
+      '---',
+      `${v('nom')}${v('societe') ? ` · ${v('societe')}` : ''}`,
+      `Tél. : ${v('telephone')}`,
+      `E-mail : ${v('email')}`,
+    ].join('\n');
+    const lien = `mailto:${adresse}?subject=${encodeURIComponent(`[Site web] ${v('objet')}`)}&body=${encodeURIComponent(corps)}`;
+    confirmation.hidden = false;
+    confirmation.innerHTML = '';
+    const p1 = document.createElement('p'); p1.textContent = `Votre messagerie s'ouvre avec le message adressé à : ${libelle} (${adresse}). Vérifiez-le, puis envoyez-le.`;
+    const p2 = document.createElement('p'); p2.textContent = 'Si rien ne s’ouvre, écrivez directement à cette adresse : ';
+    const a = document.createElement('a'); a.href = lien; a.textContent = adresse; p2.appendChild(a);
+    confirmation.append(p1, p2);
+    window.location.href = lien;
+  });
+}

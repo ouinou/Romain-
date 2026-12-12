@@ -63,7 +63,11 @@ Informations légales : RAHA TRANSPORT SARL (société à responsabilité limit�
 
 ## Contact
 Nos équipes vous reçoivent à notre siège de Douala et répondent à vos demandes par téléphone et par e-mail.
-Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : [À compléter] · E-mail : Direction direction@rahatransportt.com, Informations générales info@rahatransportt.com, Service commercial commercial@rahatransportt.com, Logistique logistique@rahatransportt.com · Plan d'accès : après création de la fiche Google Maps.
+Siège : Rue Richard Bell, Bonadibong, Douala · Téléphone : +237 695 18 88 87, +237 696 69 34 06, +237 656 98 17 08 · Horaires : [À compléter] · E-mail : Direction générale direction@rahatransportt.com, Informations générales info@rahatransportt.com, Administration, finances et gestion commerciale daf@rahatransportt.com, Logistique, transport et suivi des opérations logistique@rahatransportt.com · Plan d'accès : après création de la fiche Google Maps.
+
+**Formulaire de contact : Écrire à nos services**
+Champs : Service concerné (obligatoire, liste déroulante : Direction générale, Informations générales, Administration, finances et gestion commerciale, Logistique, transport et suivi des opérations) · Nom et prénom* · Société · Téléphone* · E-mail* · Objet* · Message*.
+Le service choisi détermine l'adresse destinataire. Le site n'a pas de serveur : la messagerie du visiteur s'ouvre avec le message prêt, adressé au bon service (objet préfixé « [Site web] »).
 
 ## Mentions légales
 Éditeur, hébergeur [À compléter], données personnelles (aucun cookie de suivi, aucune donnée collectée), propriété des contenus. À faire relire.

@@ -41,7 +41,31 @@
   <div class="coordonnees">
     <div class="bloc"><h3>Siège</h3><p>RAHA TRANSPORT SARL<br>Rue Richard Bell, Bonadibong<br>Douala, Cameroun</p><p style="margin-top:14px"><span class="a-completer">[À compléter : horaires d’ouverture]</span></p></div>
     <div class="bloc"><h3>Téléphone</h3><p><a href="tel:+237695188887">+237 695 18 88 87</a></p><p><a href="tel:+237696693406">+237 696 69 34 06</a></p><p><a href="tel:+237656981708">+237 656 98 17 08</a></p></div>
-    <div class="bloc"><h3>E-mail</h3><p class="mail"><span>Direction</span><a href="mailto:direction@rahatransportt.com">direction@rahatransportt.com</a></p><p class="mail"><span>Informations générales</span><a href="mailto:info@rahatransportt.com">info@rahatransportt.com</a></p><p class="mail"><span>Service commercial</span><a href="mailto:commercial@rahatransportt.com">commercial@rahatransportt.com</a></p><p class="mail"><span>Logistique</span><a href="mailto:logistique@rahatransportt.com">logistique@rahatransportt.com</a></p></div>
+    <div class="bloc"><h3>E-mail</h3><p class="mail"><span>Direction générale</span><a href="mailto:direction@rahatransportt.com">direction@rahatransportt.com</a></p><p class="mail"><span>Informations générales</span><a href="mailto:info@rahatransportt.com">info@rahatransportt.com</a></p><p class="mail"><span>Administration, finances et gestion commerciale</span><a href="mailto:daf@rahatransportt.com">daf@rahatransportt.com</a></p><p class="mail"><span>Logistique, transport et suivi des opérations</span><a href="mailto:logistique@rahatransportt.com">logistique@rahatransportt.com</a></p></div>
+  </div>
+  <div class="contact-formulaire">
+    <div class="intro-form">
+      <span class="surtitre">Formulaire de contact</span>
+      <h2 id="t-form">Écrire à nos services</h2>
+      <p>Choisissez le service concerné par votre demande : votre message lui est adressé directement.</p>
+      <ul class="services-liste"><li><strong>Direction générale</strong><span>direction@rahatransportt.com</span></li><li><strong>Informations générales</strong><span>info@rahatransportt.com</span></li><li><strong>Administration, finances et gestion commerciale</strong><span>daf@rahatransportt.com</span></li><li><strong>Logistique, transport et suivi des opérations</strong><span>logistique@rahatransportt.com</span></li></ul>
+    </div>
+    <form class="formulaire" id="contact" novalidate aria-labelledby="t-form" data-domaine="rahatransportt.com">
+      <label class="large" for="service"><span>Service concerné <b class="obligatoire" aria-hidden="true">*</b></span>
+        <select id="service" name="service" required>
+          <option value="">Choisissez le service destinataire…</option>
+          <option value="direction">Direction générale</option><option value="info">Informations générales</option><option value="daf">Administration, finances et gestion commerciale</option><option value="logistique">Logistique, transport et suivi des opérations</option>
+        </select></label>
+      <label for="nom"><span>Nom et prénom <b class="obligatoire" aria-hidden="true">*</b></span><input id="nom" name="nom" required autocomplete="name" maxlength="120"></label>
+      <label for="societe"><span>Société</span><input id="societe" name="societe" autocomplete="organization" maxlength="120"></label>
+      <label for="telephone"><span>Téléphone <b class="obligatoire" aria-hidden="true">*</b></span><input id="telephone" name="telephone" type="tel" required autocomplete="tel" maxlength="30"></label>
+      <label for="email"><span>E-mail <b class="obligatoire" aria-hidden="true">*</b></span><input id="email" name="email" type="email" required autocomplete="email" maxlength="160"></label>
+      <label class="large" for="objet"><span>Objet <b class="obligatoire" aria-hidden="true">*</b></span><input id="objet" name="objet" required maxlength="150"></label>
+      <label class="large" for="message"><span>Message <b class="obligatoire" aria-hidden="true">*</b></span><textarea id="message" name="message" rows="6" required maxlength="3000"></textarea></label>
+      <p class="erreur large" role="alert" hidden></p>
+      <div class="large actions-form"><button class="btn-envoyer" type="submit">Envoyer le message</button><span class="note">Les champs marqués <b class="obligatoire">*</b> sont obligatoires.</span></div>
+      <div class="confirmation large" role="status" hidden></div>
+    </form>
   </div>
   <div class="carte"><div><strong>Plan d’accès</strong><br>à intégrer une fois la fiche Google Maps de RAHA TRANSPORT créée</div></div>
 </div></section>
