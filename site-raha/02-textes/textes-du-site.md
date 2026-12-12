@@ -91,3 +91,15 @@ Hiérarchie : DG → DGA et DAF → Chargé de mission → trois responsables.
 | Tchozie Abdraman Kodrey | Responsable transit et gestion documentaire |
 | Lamine Yaya | Responsable logistique et transport |
 | Cherif Mahamat | Responsable du suivi des opérations |
+
+## Accueil – Nos partenaires
+
+RAHA TRANSPORT travaille aux côtés du Port Autonome de Douala et de compagnies maritimes internationales pour l'enlèvement et l'acheminement des conteneurs.
+
+- Port Autonome de Douala
+- Maersk
+- MSC – Mediterranean Shipping Company
+
+Logos fournis par RAHA (fichiers dans `04-site-de-depart/assets/partenaires/`). À confirmer : l'accord écrit de chaque partenaire pour l'usage de son logo, et des versions officielles en haute définition (SVG ou PNG).
+
+Photos retouchées : l'emblème officiel du PAD remplace l'emblème approximatif sur les enseignes, et le logo MSC remplace le sigle « MRC » sur les conteneurs bleus.

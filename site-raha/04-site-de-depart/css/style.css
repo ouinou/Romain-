@@ -307,3 +307,10 @@ p { margin: 0 0 1em; }
   .branches .noeud:first-child::after { top: -4px; }
   .branches .noeud:last-child::after { bottom: auto; height: 60px; }
 }
+
+/* Partenaires */
+.partenaires { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.partenaire { background: var(--blanc); border: 1px solid var(--ligne); border-top: 4px solid var(--vert); padding: 28px 24px 22px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 18px; text-align: center; min-height: 210px; }
+.partenaire img { max-height: 110px; max-width: 80%; width: auto; height: auto; object-fit: contain; }
+.partenaire span { font: 600 .92rem var(--titres); color: var(--encre); }
+@media (max-width: 760px) { .partenaires { grid-template-columns: 1fr; } .partenaire { min-height: 0; } }
