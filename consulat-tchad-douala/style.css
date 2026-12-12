@@ -154,3 +154,4 @@ h2{font-family:var(--serif);color:var(--bleu);font-size:1.75rem;margin:0 0 8px}
 .galerie.trois{grid-template-columns:repeat(3,1fr)}
 @media (max-width:860px){.galerie.trois{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.galerie.trois{grid-template-columns:1fr}}
+.galerie .portrait-photo img{object-position:center 20%}
