@@ -274,3 +274,4 @@ form.demarche legend{font-family:var(--serif);font-weight:700;color:var(--bleu);
   body.impression .fiche{box-shadow:none;padding:0;max-width:none}
   body.impression *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+.document h3{font-family:var(--serif);color:var(--bleu)}
