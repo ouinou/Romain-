@@ -10,6 +10,12 @@ ICI = pathlib.Path(__file__).parent
 TITRES = {
     "urgences.html": "Urgences consulaires",
     "actualites.html": "Actualités",
+    "demarches.html": "Démarches en ligne",
+    "carte-consulaire.html": "Demande de carte consulaire",
+    "acte-naissance.html": "Demande d'acte de naissance",
+    "laissez-passer.html": "Demande de laissez-passer",
+    "visas.html": "Visas pour le Tchad",
+    "agents.html": "Espace agents",
     "communiques/0037-cgtd-2026.html": "Communiqué N° 0037/CGTD/2026 – Retrait des passeports biométriques",
 }
 accueil = (ICI / "index.html").read_text(encoding="utf-8")

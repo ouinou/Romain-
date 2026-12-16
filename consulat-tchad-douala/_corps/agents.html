@@ -1,0 +1,39 @@
+<main>
+<div class="conteneur">
+  <p class="fil"><a href="index.html"><span data-l="fr">Accueil</span><span data-l="en" hidden>Home</span></a> › <span data-l="fr">Espace agents</span><span data-l="en" hidden>Staff area</span></p>
+</div>
+<section class="cache-apres-envoi">
+  <div class="conteneur">
+    <h2 class="titre-filet" data-l="fr">Espace agents – registre des démarches (prototype)</h2>
+    <h2 class="titre-filet" data-l="en" hidden>Staff area – applications register (prototype)</h2>
+    <p class="chapeau" data-l="fr">Importez les dossiers (.json) remis par les demandeurs sur clé USB. Vous pouvez consulter et imprimer chaque fiche, récupérer les photos 4x4 et les pièces jointes, et exporter le registre au format tableur (CSV, lisible dans Excel).</p>
+    <p class="chapeau" data-l="en" hidden>Import the files (.json) handed over by applicants on USB keys. You can view and print each form, retrieve the 4x4 photos and attachments, and export the register as a spreadsheet (CSV, opens in Excel).</p>
+    <div class="avis" style="margin-bottom:28px">
+      <p data-l="fr" style="margin:0">Prototype : les dossiers restent dans ce navigateur et disparaissent à la fermeture de la page. La version définitive demandera un serveur sécurisé, des comptes agents et une base de données, comme le prévoit le cahier des charges (gestion des dossiers, tableau de bord, journal d'audit).</p>
+      <p data-l="en" hidden style="margin:0">Prototype: files stay in this browser and are cleared when the page is closed. The final version will require a secure server, staff accounts and a database, as set out in the specifications (case management, dashboard, audit log).</p>
+    </div>
+    <div id="registre">
+      <p class="outils-registre">
+        <label class="btn btn-bleu"><span data-l="fr">Importer des dossiers (.json)</span><span data-l="en" hidden>Import files (.json)</span><input type="file" accept=".json,application/json" multiple hidden></label>
+        <button type="button" class="btn btn-clair" data-action="csv"><span data-l="fr">Exporter le registre (CSV)</span><span data-l="en" hidden>Export register (CSV)</span></button>
+        <button type="button" class="btn btn-clair" data-action="photos"><span data-l="fr">Télécharger toutes les photos</span><span data-l="en" hidden>Download all photos</span></button>
+      </p>
+      <p class="note vide-registre"><span data-l="fr">Aucun dossier importé.</span><span data-l="en" hidden>No file imported.</span></p>
+      <div class="tableau-defile"><table class="tableau" hidden>
+        <thead><tr><th><span data-l="fr">Référence</span><span data-l="en" hidden>Reference</span></th><th><span data-l="fr">Démarche</span><span data-l="en" hidden>Procedure</span></th><th>Date</th><th><span data-l="fr">Nom</span><span data-l="en" hidden>Name</span></th><th><span data-l="fr">Téléphone</span><span data-l="en" hidden>Phone</span></th><th><span data-l="fr">Pièces</span><span data-l="en" hidden>Files</span></th><th></th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+<section class="zone-fiche" id="zone-fiche" hidden>
+  <div class="conteneur">
+    <div class="actions-fiche pas-imprime">
+      <button type="button" class="btn btn-bleu" data-action="imprimer"><span data-l="fr">Imprimer la fiche</span><span data-l="en" hidden>Print the form</span></button>
+    </div>
+    <div class="contenu-fiche"></div>
+  </div>
+</section>
+<script src="codes.js"></script>
+<script src="formulaires.js" defer></script>
+</main>

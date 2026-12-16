@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace agents – Consulat général du Tchad à Douala</title>
+<meta name="description" content="Site officiel du Consulat général de la République du Tchad à Douala (Cameroun) : communiqués, passeports biométriques, services consulaires et contact.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="maquette" role="note"><span data-l="fr">Maquette de démonstration – site en cours de validation par le Consulat général</span><span data-l="en" hidden>Demonstration mock-up – website pending approval by the Consulate General</span></div>
+<div class="drapeau" aria-hidden="true"></div>
+<div class="barre-haut">
+  <div class="conteneur">
+    <span>
+      <a href="tel:+237658572230">+237 658 57 22 30</a> &nbsp;·&nbsp;
+      <a href="mailto:directionconsulaire@gmail.com">directionconsulaire@gmail.com</a>
+    </span>
+    <span class="langues" role="group" aria-label="Langue / Language">
+      <button type="button" data-langue="fr" aria-pressed="true">FR</button>
+      <button type="button" data-langue="en" aria-pressed="false">EN</button>
+    </span>
+  </div>
+</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="marque" href="index.html">
+      <img src="img/armoiries-tchad.png" alt="Armoiries de la République du Tchad">
+      <span>
+        <strong data-l="fr">Consulat général du Tchad à Douala</strong>
+        <strong data-l="en" hidden>Consulate General of Chad in Douala</strong>
+        <span data-l="fr">République du Tchad · Unité – Travail – Progrès</span>
+        <span data-l="en" hidden>Republic of Chad · Unity – Work – Progress</span>
+      </span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html#communiques"><span data-l="fr">Communiqués</span><span data-l="en" hidden>Notices</span></a></li>
+        <li><a href="demarches.html"><span data-l="fr">Démarches</span><span data-l="en" hidden>Services</span></a></li>
+        <li><a href="visas.html"><span data-l="fr">Visas</span><span data-l="en" hidden>Visas</span></a></li>
+        <li><a href="actualites.html"><span data-l="fr">Actualités</span><span data-l="en" hidden>News</span></a></li>
+        <li><a href="index.html#consulat"><span data-l="fr">Le Consulat</span><span data-l="en" hidden>The Consulate</span></a></li>
+        <li><a href="urgences.html"><span data-l="fr">Urgences</span><span data-l="en" hidden>Emergencies</span></a></li>
+        <li><a href="index.html#contact"><span data-l="fr">Contact</span><span data-l="en" hidden>Contact</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="conteneur">
+  <p class="fil"><a href="index.html"><span data-l="fr">Accueil</span><span data-l="en" hidden>Home</span></a> › <span data-l="fr">Espace agents</span><span data-l="en" hidden>Staff area</span></p>
+</div>
+<section class="cache-apres-envoi">
+  <div class="conteneur">
+    <h2 class="titre-filet" data-l="fr">Espace agents – registre des démarches (prototype)</h2>
+    <h2 class="titre-filet" data-l="en" hidden>Staff area – applications register (prototype)</h2>
+    <p class="chapeau" data-l="fr">Importez les dossiers (.json) remis par les demandeurs sur clé USB. Vous pouvez consulter et imprimer chaque fiche, récupérer les photos 4x4 et les pièces jointes, et exporter le registre au format tableur (CSV, lisible dans Excel).</p>
+    <p class="chapeau" data-l="en" hidden>Import the files (.json) handed over by applicants on USB keys. You can view and print each form, retrieve the 4x4 photos and attachments, and export the register as a spreadsheet (CSV, opens in Excel).</p>
+    <div class="avis" style="margin-bottom:28px">
+      <p data-l="fr" style="margin:0">Prototype : les dossiers restent dans ce navigateur et disparaissent à la fermeture de la page. La version définitive demandera un serveur sécurisé, des comptes agents et une base de données, comme le prévoit le cahier des charges (gestion des dossiers, tableau de bord, journal d'audit).</p>
+      <p data-l="en" hidden style="margin:0">Prototype: files stay in this browser and are cleared when the page is closed. The final version will require a secure server, staff accounts and a database, as set out in the specifications (case management, dashboard, audit log).</p>
+    </div>
+    <div id="registre">
+      <p class="outils-registre">
+        <label class="btn btn-bleu"><span data-l="fr">Importer des dossiers (.json)</span><span data-l="en" hidden>Import files (.json)</span><input type="file" accept=".json,application/json" multiple hidden></label>
+        <button type="button" class="btn btn-clair" data-action="csv"><span data-l="fr">Exporter le registre (CSV)</span><span data-l="en" hidden>Export register (CSV)</span></button>
+        <button type="button" class="btn btn-clair" data-action="photos"><span data-l="fr">Télécharger toutes les photos</span><span data-l="en" hidden>Download all photos</span></button>
+      </p>
+      <p class="note vide-registre"><span data-l="fr">Aucun dossier importé.</span><span data-l="en" hidden>No file imported.</span></p>
+      <div class="tableau-defile"><table class="tableau" hidden>
+        <thead><tr><th><span data-l="fr">Référence</span><span data-l="en" hidden>Reference</span></th><th><span data-l="fr">Démarche</span><span data-l="en" hidden>Procedure</span></th><th>Date</th><th><span data-l="fr">Nom</span><span data-l="en" hidden>Name</span></th><th><span data-l="fr">Téléphone</span><span data-l="en" hidden>Phone</span></th><th><span data-l="fr">Pièces</span><span data-l="en" hidden>Files</span></th><th></th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+<section class="zone-fiche" id="zone-fiche" hidden>
+  <div class="conteneur">
+    <div class="actions-fiche pas-imprime">
+      <button type="button" class="btn btn-bleu" data-action="imprimer"><span data-l="fr">Imprimer la fiche</span><span data-l="en" hidden>Print the form</span></button>
+    </div>
+    <div class="contenu-fiche"></div>
+  </div>
+</section>
+<script src="codes.js"></script>
+<script src="formulaires.js" defer></script>
+</main>
+
+
+<footer class="pied">
+  <div class="conteneur">
+    <div>
+      <h4 data-l="fr">Consulat général de la République du Tchad à Douala</h4>
+      <h4 data-l="en" hidden>Consulate General of the Republic of Chad in Douala</h4>
+      <p>Douala-Bonapriso, avenue Charles de Gaulle<br>+237 658 57 22 30</p>
+    </div>
+    <div>
+      <h4 data-l="fr">Rubriques</h4><h4 data-l="en" hidden>Sections</h4>
+      <ul>
+        <li><a href="index.html#communiques"><span data-l="fr">Communiqués</span><span data-l="en" hidden>Notices</span></a></li>
+        <li><a href="demarches.html"><span data-l="fr">Démarches en ligne</span><span data-l="en" hidden>Online services</span></a></li>
+        <li><a href="visas.html">Visas</a></li>
+        <li><a href="agents.html"><span data-l="fr">Espace agents</span><span data-l="en" hidden>Staff area</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-l="fr">Liens utiles</h4><h4 data-l="en" hidden>Useful links</h4>
+      <ul>
+        <li><a href="https://ambassade-tchad-cameroun.com" target="_blank" rel="noopener"><span data-l="fr">Ambassade du Tchad au Cameroun</span><span data-l="en" hidden>Embassy of Chad in Cameroon</span></a></li>
+        <li><a href="https://presidence.td" target="_blank" rel="noopener"><span data-l="fr">Présidence de la République du Tchad</span><span data-l="en" hidden>Presidency of Chad</span></a></li>
+        <li><a href="https://diplomatie.gouv.td" target="_blank" rel="noopener"><span data-l="fr">Ministère des Affaires étrangères du Tchad</span><span data-l="en" hidden>Ministry of Foreign Affairs of Chad</span></a></li>
+        <li><a href="https://www.prc.cm" target="_blank" rel="noopener"><span data-l="fr">Présidence de la République du Cameroun</span><span data-l="en" hidden>Presidency of Cameroon</span></a></li>
+        <li><a href="urgences.html"><span data-l="fr">Urgences consulaires</span><span data-l="en" hidden>Consular emergencies</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+237658572230"><span data-l="fr">Appeler</span><span data-l="en" hidden>Call</span></a></li>
+        <li><a href="mailto:directionconsulaire@gmail.com"><span data-l="fr">Écrire</span><span data-l="en" hidden>Email</span></a></li>
+      </ul>
+    </div>
+    <div class="bas">
+      <span>© 2026 <span data-l="fr">Consulat général de la République du Tchad à Douala</span><span data-l="en" hidden>Consulate General of the Republic of Chad in Douala</span></span>
+      <span><span data-l="fr">Armoiries : </span><span data-l="en" hidden>Coat of arms: </span><a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chad.svg" target="_blank" rel="noopener">Milenioscuro</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></span>
+      <span data-l="fr">Unité – Travail – Progrès</span><span data-l="en" hidden>Unity – Work – Progress</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
