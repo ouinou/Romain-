@@ -275,3 +275,33 @@ form.demarche legend{font-family:var(--serif);font-weight:700;color:var(--bleu);
   body.impression *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 .document h3{font-family:var(--serif);color:var(--bleu)}
+
+/* ---------- Papier à en-tête du Consulat (au-dessus de l'en-tête du site) ---------- */
+.papier-entete{position:relative;overflow:hidden;background:#fff;border-bottom:1px solid var(--bord)}
+.bande-diag{position:absolute;left:34px;top:0;width:110px;height:360px;display:flex;transform:rotate(40deg);transform-origin:top left;pointer-events:none}
+.bande-diag i{flex:1}.bande-diag i:nth-child(1){background:var(--bleu)}.bande-diag i:nth-child(2){background:var(--jaune)}.bande-diag i:nth-child(3){background:var(--rouge)}
+.papier-entete .conteneur{padding-top:14px;padding-bottom:12px}
+.rep-titre{margin:0 0 6px;text-align:center;font-family:var(--serif);font-weight:800;font-size:1.35rem;letter-spacing:.04em;color:var(--texte)}
+.trois-colonnes{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.cote{margin:0;font-family:var(--serif);font-weight:700;font-size:.92rem;line-height:1.35;color:var(--bleu);letter-spacing:.01em}
+.cote-fr{padding-left:70px}
+.cote-en{justify-self:end}
+.centre-armoiries{display:flex;flex-direction:column;align-items:center}
+.centre-armoiries img{width:118px;height:auto}
+.centre-armoiries span{font-size:.72rem;line-height:1.3}
+/* armoiries en filigrane au milieu de la page */
+body::before{content:"";position:fixed;left:50%;top:55%;width:min(62vw,520px);aspect-ratio:1;transform:translate(-50%,-50%);background:url(img/armoiries-tchad.png) center/contain no-repeat;opacity:.05;z-index:-1;pointer-events:none}
+.fond-gris{background:rgba(246,247,250,.82)}
+/* pied de page : coordonnées comme sur le papier du Consulat */
+.papier-pied{grid-column:1/-1;text-align:center;font-size:.9rem;line-height:1.6;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+.papier-pied a{color:inherit}
+@media (max-width:760px){
+  .rep-titre{font-size:1.05rem}
+  .trois-colonnes{grid-template-columns:1fr 1fr;grid-template-areas:"c c" "fr en";gap:8px 12px}
+  .centre-armoiries{grid-area:c}.cote-fr{grid-area:fr;padding-left:0}.cote-en{grid-area:en;text-align:right}
+  .cote{font-size:.66rem}
+  .centre-armoiries img{width:80px}
+  .centre-armoiries span{font-size:.62rem}
+  .bande-diag{left:14px;width:60px;height:200px}
+}
+@media print{body::before{display:none}}
