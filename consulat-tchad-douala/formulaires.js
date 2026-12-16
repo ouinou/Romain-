@@ -54,6 +54,47 @@
   new MutationObserver(majTextes).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   majTextes();
 
+  // ---- Arrondissements et quartiers de Douala : listes déroulantes liées ----
+  var AUTRE = '__autre';
+  function option(sel, val, fr, en) {
+    var o = document.createElement('option');
+    o.value = val;
+    if (en) { o.dataset.fr = fr; o.dataset.en = en; }
+    o.textContent = fr;
+    sel.appendChild(o);
+  }
+  document.querySelectorAll('select[data-arr]').forEach(function (arr) {
+    var liste = window.CGTD_DOUALA || {};
+    var q = document.querySelector('select[data-quartier-de="' + arr.id + '"]');
+    var prec = document.querySelector('[data-precision-de="' + arr.id + '"]');
+    var precIn = prec.querySelector('input');
+    Object.keys(liste).forEach(function (k) { option(arr, k, k); });
+    option(arr, AUTRE, 'Autre ville (préciser)', 'Other town (specify)');
+    function majPrecision() {
+      var besoin = arr.value === AUTRE || q.value === AUTRE;
+      prec.hidden = !besoin;
+      precIn.required = besoin;
+      if (!besoin) precIn.value = '';
+    }
+    arr.addEventListener('change', function () {
+      q.innerHTML = '';
+      if (!arr.value) option(q, '', "Choisir d'abord l'arrondissement", 'First choose the district');
+      else if (arr.value === AUTRE) option(q, '', 'Sans objet', 'Not applicable');
+      else {
+        option(q, '', 'Choisir…', 'Choose…');
+        (liste[arr.value] || []).slice().sort(function (a, b) { return a.localeCompare(b, 'fr'); })
+          .forEach(function (n) { option(q, n, n); });
+        option(q, AUTRE, 'Autre quartier (préciser)', 'Other neighbourhood (specify)');
+      }
+      q.disabled = arr.value === AUTRE;
+      q.required = arr.value !== AUTRE;
+      majTextes();
+      majPrecision();
+    });
+    q.addEventListener('change', majPrecision);
+  });
+  majTextes();
+
   // ---- Photo 4x4 : recadrage carré, 472 x 472 px --------------------------
   function preparerPhoto(fichier) {
     return new Promise(function (ok, ko) {
@@ -191,6 +232,7 @@
       form.querySelectorAll('fieldset').forEach(function (fs) {
         var s = { titre: visible(fs.querySelector('legend')), champs: [] };
         fs.querySelectorAll('.champ').forEach(function (ch) {
+          if (ch.hidden) return;
           var el = ch.querySelector('input,select,textarea');
           if (!el || el.type === 'file') return;
           var v = el.tagName === 'SELECT' ? (el.value ? el.options[el.selectedIndex].textContent : '') : el.value.trim();

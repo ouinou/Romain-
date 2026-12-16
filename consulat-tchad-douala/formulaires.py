@@ -15,6 +15,19 @@ def F(n, fr, en, t="text", req=True, opts=None, large=False, aide=None, val=None
     return dict(n=n, fr=fr, en=en, t=t, req=req, opts=opts, large=large, aide=aide, val=val)
 
 
+def douala(p, lieu_dit=True):
+    """Arrondissement et quartier en listes déroulantes (liste dans quartiers.js), puis lieu-dit."""
+    c = [F(p + "_arrondissement", "Arrondissement (commune)", "District (council)", "arr"),
+         F(p + "_quartier", "Quartier", "Neighbourhood", "quart", val=p + "_arrondissement"),
+         F(p + "_precision", "Précisez la ville ou le quartier", "Specify the town or neighbourhood", "precision",
+           req=False, val=p + "_arrondissement")]
+    if lieu_dit:
+        c.append(F(p + "_lieu_dit", "Lieu-dit / point de repère", "Landmark", large=True,
+                   aide=("Exemple : derrière la pharmacie X, face à l'école Y, carrefour Z.",
+                         "Example: behind X pharmacy, opposite Y school, Z junction.")))
+    return c
+
+
 SEXE = [("M", "Masculin", "Male"), ("F", "Féminin", "Female")]
 OUI_NON = [("oui", "Oui", "Yes"), ("non", "Non", "No")]
 
@@ -31,6 +44,14 @@ def champ(f):
             code = f' data-code="{v}"' if v.startswith(("visa-", "laissez-")) else ""
             o += f'<option value="{v}" data-fr="{fr}" data-en="{en}"{code}>{fr}</option>'
         el = f'<select id="{i}" name="{i}"{req}>{o}</select>'
+    elif t == "arr":
+        el = (f'<select id="{i}" name="{i}" data-arr{req}>'
+              '<option value="" data-fr="Choisir…" data-en="Choose…">Choisir…</option></select>')
+    elif t == "quart":
+        el = (f'<select id="{i}" name="{i}" data-quartier-de="{f["val"]}"{req}>'
+              '<option value="" data-fr="Choisir d\'abord l\'arrondissement" data-en="First choose the district">Choisir d\'abord l\'arrondissement</option></select>')
+    elif t == "precision":
+        el = f'<input type="text" id="{i}" name="{i}">'
     elif t == "textarea":
         el = f'<textarea id="{i}" name="{i}" rows="3"{req}></textarea>'
     elif t == "photo":
@@ -44,6 +65,8 @@ def champ(f):
         el = f'<input type="{t}" id="{i}" name="{i}"{v}{req}>'
     aide = f'<small class="aide">{b(*f["aide"])}</small>' if f["aide"] else ""
     cl = "champ large" if f["large"] or t in ("textarea", "photo", "pieces") else "champ"
+    if t == "precision":
+        return f'<div class="{cl}" data-precision-de="{f["val"]}" hidden>{lab}{el}{aide}</div>'
     return f'<div class="{cl}">{lab}{el}{aide}</div>'
 
 
@@ -112,6 +135,7 @@ def page(fichier, type_, titre_fr, titre_en, intro, blocs, encadre=""):
 </section>
 {ZONE_FICHE}
 <script src="codes.js"></script>
+<script src="quartiers.js"></script>
 <script src="formulaires.js" defer></script>
 </main>
 '''
@@ -149,7 +173,7 @@ page("carte-consulaire.html", "CC", "Demande de carte consulaire", "Consular car
          F("date_piece", "Délivrée le", "Issued on", "date", req=False),
          F("lieu_piece", "Délivrée à", "Issued at", req=False)]),
       bloc("Résidence au Cameroun", "Residence in Cameroon", [
-         F("ville", "Ville", "City"), F("quartier", "Quartier", "District"),
+         *douala("residence"),
          F("date_arrivee", "Date d'arrivée au Cameroun", "Date of arrival in Cameroon", "date", req=False),
          F("telephone", "Téléphone", "Phone", "tel"),
          F("email", "Adresse électronique", "Email", "email", req=False)]),
@@ -174,7 +198,7 @@ page("acte-naissance.html", "AN", "Demande d'acte de naissance (enfant)", "Birth
          F("enfant_sexe", "Sexe", "Sex", "select", opts=SEXE),
          F("enfant_date", "Date de naissance", "Date of birth", "date"),
          F("enfant_heure", "Heure de naissance", "Time of birth", "time", req=False),
-         F("enfant_lieu", "Lieu de naissance (ville)", "Place of birth (city)"),
+         *douala("naissance", lieu_dit=False),
          F("enfant_etablissement", "Formation sanitaire", "Hospital or health centre", req=False)]),
       bloc("Le père", "The father", personne("pere")),
       bloc("La mère", "The mother", personne("mere")),
