@@ -305,3 +305,9 @@ body::before{content:"";position:fixed;left:50%;top:55%;width:min(62vw,520px);as
   .bande-diag{left:14px;width:60px;height:200px}
 }
 @media print{body::before{display:none}}
+/* Envoi de la demande à l'application du Consulat */
+.btn-rouge{background:var(--rouge);color:#fff}
+.btn-rouge:disabled{opacity:.6;cursor:wait}
+.etat-envoi{flex-basis:100%;padding:10px 14px;border-radius:6px;background:#eef2f9;border:1px solid var(--bord)}
+.etat-envoi.reussi{background:#eaf4ee;border-color:#b6dcc4;color:#174d2f}
+.etat-envoi.echec{background:#fff1f3;border-color:#f2b8c3;color:#8a0b24}

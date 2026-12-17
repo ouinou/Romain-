@@ -1,6 +1,7 @@
 // Formulaires du Consulat général : fiche imprimable, photo 4x4, pièces jointes,
 // export du dossier (.json) et registre des agents.
-// Rien n'est envoyé par internet : tout reste dans le navigateur de la personne.
+// Rien n'est envoyé par internet, sauf si l'application des demandes est configurée
+// (config-app.js) et que la personne clique sur « Envoyer ma demande au Consulat ».
 (function () {
   var MAX_FICHIER = 5 * 1024 * 1024; // 5 Mo par pièce jointe
   var PHOTO_PX = 472;                // 4 cm à 300 ppp
@@ -181,7 +182,14 @@
   // ---- Formulaires des demandeurs ----------------------------------------
   document.querySelectorAll('form.demarche').forEach(function (form) {
     var zone = document.getElementById('zone-fiche');
-    var photo = null, pieces = {}, dossier = null;
+    var photo = null, pieces = {}, dossier = null, envoye = null;
+    var APP = window.CGTD_APP || {};
+    var envoi = zone && APP.api ? zone.querySelector('[data-action="envoyer"]') : null;
+    var etat = zone ? zone.querySelector('.etat-envoi') : null;
+    if (APP.api) {
+      document.querySelectorAll('.sans-envoi').forEach(function (x) { x.hidden = true; });
+      document.querySelectorAll('.avec-envoi').forEach(function (x) { x.hidden = false; });
+    }
 
     form.querySelectorAll('input[data-photo]').forEach(function (inp) {
       var apercu = form.querySelector('.apercu-photo');
@@ -227,7 +235,7 @@
         reference: 'CGTD-' + form.dataset.type + '-' + aa + '-' + alea,
         date: j.toISOString(),
         langue: L(),
-        sections: [], donnees: {}, photo: photo, pieces: []
+        sections: [], donnees: {}, brut: {}, photo: photo, pieces: []
       };
       form.querySelectorAll('fieldset').forEach(function (fs) {
         var s = { titre: visible(fs.querySelector('legend')), champs: [] };
@@ -236,6 +244,7 @@
           var el = ch.querySelector('input,select,textarea');
           if (!el || el.type === 'file') return;
           var v = el.tagName === 'SELECT' ? (el.value ? el.options[el.selectedIndex].textContent : '') : el.value.trim();
+          if (el.type === 'date') dossier.brut[el.name] = el.value;
           if (el.type === 'date' && v) v = new Date(v + 'T12:00').toLocaleDateString(L() === 'en' ? 'en-GB' : 'fr-FR');
           dossier.donnees[el.name] = v;
           s.champs.push({ libelle: visible(ch.querySelector('label')), valeur: v });
@@ -249,6 +258,8 @@
       });
       rendreFiche(dossier, zone, false);
       zone.querySelector('[data-action="photo"]').hidden = !photo;
+      if (envoi) { envoi.hidden = false; envoi.disabled = false; etat.hidden = true; etat.innerHTML = ''; }
+      envoye = null;
       form.hidden = true;
       document.querySelectorAll('.cache-apres-envoi').forEach(function (x) { x.hidden = true; });
       zone.hidden = false;
@@ -266,7 +277,40 @@
       telecharger(baseNom(dossier) + '.json', u);
       setTimeout(function () { URL.revokeObjectURL(u); }, 2000);
     });
+    if (envoi) envoi.addEventListener('click', function () {
+      if (!dossier || envoye) return;
+      envoi.disabled = true;
+      etat.hidden = false;
+      etat.className = 'etat-envoi';
+      etat.textContent = T('Envoi en cours… Ne fermez pas la page.', 'Sending… Do not close the page.');
+      var corps = Object.assign({}, dossier, { site_web: '' });
+      fetch(APP.api + '?action=deposer', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps)
+      }).then(function (r) {
+        return r.json().catch(function () { return { ok: false }; });
+      }).then(function (j) {
+        if (!j.ok) throw j;
+        envoye = j.reference;
+        dossier.reference = j.reference;
+        rendreFiche(dossier, zone, false);
+        envoi.hidden = true;
+        etat.className = 'etat-envoi reussi';
+        var lien = APP.suivi ? APP.suivi + '?ref=' + encodeURIComponent(j.reference) + (L() === 'en' ? '&lang=en' : '') : '';
+        etat.innerHTML = '<b>' + T('Demande envoyée. Votre référence : ', 'Application sent. Your reference: ') + echap(j.reference) + '</b><br>' +
+          T('La référence figure maintenant sur la fiche. Imprimez-la et apportez-la au Consulat général avec les pièces originales : la demande n\'est enregistrée qu\'après ce passage.',
+            'The reference now appears on the form. Print it and bring it to the Consulate General with the original documents: the application is registered only after this visit.') +
+          (lien ? '<br><a href="' + echap(lien) + '" target="_blank" rel="noopener">' + T('Suivre ma demande', 'Track my application') + '</a>' : '');
+      }).catch(function (j) {
+        envoi.disabled = false;
+        etat.className = 'etat-envoi echec';
+        var m = j && (L() === 'en' ? (j.error || j.erreur) : j.erreur);
+        etat.textContent = m || T('La demande n\'a pas pu être envoyée (connexion ou serveur). Réessayez, ou imprimez la fiche et apportez-la au Consulat.',
+          'The application could not be sent (connection or server). Try again, or print the form and bring it to the Consulate.');
+      });
+    });
     zone.querySelector('[data-action="modifier"]').addEventListener('click', function () {
+      if (envoye && !confirm(T('Cette demande a déjà été envoyée (référence ' + envoye + '). Si vous la modifiez et l\'envoyez de nouveau, une seconde demande sera créée. Continuer ?',
+        'This application has already been sent (reference ' + envoye + '). If you edit and send it again, a second application will be created. Continue?'))) return;
       zone.hidden = true; form.hidden = false;
       document.querySelectorAll('.cache-apres-envoi').forEach(function (x) { x.hidden = false; });
       form.scrollIntoView({ behavior: 'smooth' });

@@ -92,18 +92,26 @@ PRESENCE = f'''<div class="avis presence">
   <h3>{b("Présence obligatoire au Consulat général", "In-person visit required")}</h3>
   <p data-l="fr">Toute démarche commencée en ligne doit être validée en personne. Après avoir rempli ce formulaire, présentez-vous au Consulat général avec les pièces originales, que vous habitiez Douala ou une autre ville. Le dossier n'est enregistré et traité qu'après ce passage.</p>
   <p data-l="en" hidden>Any procedure started online must be completed in person. Once you have filled in this form, come to the Consulate General with the original documents, whether you live in Douala or elsewhere. Your application is registered and processed only after this visit.</p>
+  <div class="sans-envoi">
   <p class="note" data-l="fr">Dans cette version du site, vos informations ne sont pas transmises par internet : elles restent sur votre appareil. Vous imprimez la fiche et l'apportez au Consulat. <a href="confidentialite.html">Politique de confidentialité</a></p>
   <p class="note" data-l="en" hidden>In this version of the site, your information is not sent over the internet: it stays on your device. You print the form and bring it to the Consulate. <a href="confidentialite.html">Privacy policy</a></p>
+  </div>
+  <div class="avec-envoi" hidden>
+  <p class="note" data-l="fr">Après avoir rempli le formulaire, vous pouvez envoyer votre demande au Consulat général. Elle n'est transmise que si vous cliquez sur « Envoyer ma demande au Consulat ». Vous pouvez aussi vous contenter d'imprimer la fiche. <a href="confidentialite.html">Politique de confidentialité</a></p>
+  <p class="note" data-l="en" hidden>Once you have filled in the form, you can send your application to the Consulate General. It is sent only if you click "Send my application to the Consulate". You may also simply print the form. <a href="confidentialite.html">Privacy policy</a></p>
+  </div>
 </div>'''
 
 ZONE_FICHE = f'''<section class="zone-fiche" id="zone-fiche" hidden>
   <div class="conteneur">
     <div class="actions-fiche pas-imprime">
       <p>{b("Votre fiche est prête. Imprimez-la, signez-la et apportez-la au Consulat général avec les pièces originales.", "Your form is ready. Print it, sign it and bring it to the Consulate General with the original documents.")}</p>
+      <button type="button" class="btn btn-rouge" data-action="envoyer" hidden>{b("Envoyer ma demande au Consulat", "Send my application to the Consulate")}</button>
       <button type="button" class="btn btn-bleu" data-action="imprimer">{b("Imprimer la fiche", "Print the form")}</button>
       <button type="button" class="btn btn-clair" data-action="photo">{b("Télécharger la photo 4x4", "Download the 4x4 photo")}</button>
       <button type="button" class="btn btn-clair" data-action="dossier">{b("Enregistrer le dossier (clé USB)", "Save the file (USB key)")}</button>
       <button type="button" class="btn btn-clair" data-action="modifier">{b("Modifier", "Edit")}</button>
+      <div class="etat-envoi" aria-live="polite" hidden></div>
       <p class="note">{b("Le fichier du dossier (.json) contient vos réponses, votre photo et vos pièces jointes. Vous pouvez le copier sur une clé USB et le remettre à l'agent consulaire, qui l'importe dans son registre.", "The file (.json) contains your answers, photo and attachments. You can copy it to a USB key and hand it to the consular officer, who imports it into the register.")}</p>
     </div>
     <div class="contenu-fiche"></div>
@@ -134,6 +142,7 @@ def page(fichier, type_, titre_fr, titre_en, intro, blocs, encadre=""):
   </div>
 </section>
 {ZONE_FICHE}
+<script src="config-app.js"></script>
 <script src="codes.js"></script>
 <script src="quartiers.js"></script>
 <script src="formulaires.js" defer></script>
