@@ -311,3 +311,7 @@ body::before{content:"";position:fixed;left:50%;top:55%;width:min(62vw,520px);as
 .etat-envoi{flex-basis:100%;padding:10px 14px;border-radius:6px;background:#eef2f9;border:1px solid var(--bord)}
 .etat-envoi.reussi{background:#eaf4ee;border-color:#b6dcc4;color:#174d2f}
 .etat-envoi.echec{background:#fff1f3;border-color:#f2b8c3;color:#8a0b24}
+.suivi-form{max-width:640px;margin:18px 0}
+#resultat-suivi{max-width:640px;margin-bottom:18px}
+#resultat-suivi .etat-envoi{display:block}
+.avis-demo{flex-basis:100%;margin:0;padding:8px 12px;background:#fff7d6;border:1px solid #e9cf6b;border-radius:6px;font-size:.92rem}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suivre ma demande – Consulat général du Tchad à Douala</title>
+<meta name="description" content="Site officiel du Consulat général de la République du Tchad à Douala (Cameroun) : communiqués, passeports biométriques, services consulaires et contact.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="maquette" role="note"><span data-l="fr">Maquette de démonstration – site en cours de validation par le Consulat général</span><span data-l="en" hidden>Demonstration mock-up – website pending approval by the Consulate General</span></div>
+<div class="drapeau" aria-hidden="true"></div>
+<div class="barre-haut">
+  <div class="conteneur">
+    <span>
+      <a href="tel:+237658572230">+237 658 57 22 30</a> &nbsp;·&nbsp;
+      <a href="mailto:directionconsulaire@gmail.com">directionconsulaire@gmail.com</a>
+    </span>
+    <span class="langues" role="group" aria-label="Langue / Language">
+      <button type="button" data-langue="fr" aria-pressed="true">FR</button>
+      <button type="button" data-langue="en" aria-pressed="false">EN</button>
+    </span>
+  </div>
+</div>
+
+<div class="papier-entete">
+  <div class="bande-diag" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="conteneur">
+    <p class="rep-titre">RÉPUBLIQUE DU TCHAD</p>
+    <div class="trois-colonnes">
+      <p class="cote cote-fr" lang="fr">CONSULAT GÉNÉRAL DE LA<br>RÉPUBLIQUE DU TCHAD<br>À DOUALA-CAMEROUN</p>
+      <div class="centre-armoiries">
+        <img src="img/armoiries-tchad.png" alt="Armoiries de la République du Tchad">
+        <span lang="fr">Unité – Travail – Progrès</span>
+        <span lang="en">Unity – Work – Progress</span>
+      </div>
+      <p class="cote cote-en" lang="en">CONSULATE GENERAL OF<br>THE REPUBLIC OF CHAD<br>IN DOUALA-CAMEROON</p>
+    </div>
+  </div>
+</div>
+<header class="entete">
+  <div class="conteneur">
+    <a class="marque" href="index.html">
+      <img src="img/armoiries-tchad.png" alt="Armoiries de la République du Tchad">
+      <span>
+        <strong data-l="fr">Consulat général du Tchad à Douala</strong>
+        <strong data-l="en" hidden>Consulate General of Chad in Douala</strong>
+        <span data-l="fr">République du Tchad · Unité – Travail – Progrès</span>
+        <span data-l="en" hidden>Republic of Chad · Unity – Work – Progress</span>
+      </span>
+    </a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html#communiques"><span data-l="fr">Communiqués</span><span data-l="en" hidden>Notices</span></a></li>
+        <li><a href="demarches.html"><span data-l="fr">Démarches</span><span data-l="en" hidden>Services</span></a></li>
+        <li><a href="visas.html"><span data-l="fr">Visas</span><span data-l="en" hidden>Visas</span></a></li>
+        <li><a href="actualites.html"><span data-l="fr">Actualités</span><span data-l="en" hidden>News</span></a></li>
+        <li><a href="index.html#consulat"><span data-l="fr">Le Consulat</span><span data-l="en" hidden>The Consulate</span></a></li>
+        <li><a href="urgences.html"><span data-l="fr">Urgences</span><span data-l="en" hidden>Emergencies</span></a></li>
+        <li><a href="index.html#contact"><span data-l="fr">Contact</span><span data-l="en" hidden>Contact</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="conteneur">
+  <p class="fil"><a href="index.html"><span data-l="fr">Accueil</span><span data-l="en" hidden>Home</span></a> › <a href="demarches.html"><span data-l="fr">Démarches en ligne</span><span data-l="en" hidden>Online services</span></a> › <span data-l="fr">Suivre ma demande</span><span data-l="en" hidden>Track my application</span></p>
+</div>
+<section>
+  <div class="conteneur document">
+    <h2 data-l="fr">Suivre ma demande</h2><h2 data-l="en" hidden>Track my application</h2>
+    <p data-l="fr">Saisissez la référence inscrite sur votre fiche et la date de naissance indiquée dans la demande (pour un acte de naissance : celle de l'enfant).</p>
+    <p data-l="en" hidden>Enter the reference shown on your form and the date of birth given in the application (for a birth certificate: the child's).</p>
+    <form id="form-suivi" class="demarche suivi-form">
+      <div class="champs">
+        <div class="champ"><label for="reference"><span data-l="fr">Référence</span><span data-l="en" hidden>Reference</span></label><input id="reference" name="reference" required placeholder="CGTD-CC-20261217-ABC123" autocomplete="off"></div>
+        <div class="champ"><label for="naissance"><span data-l="fr">Date de naissance</span><span data-l="en" hidden>Date of birth</span></label><input id="naissance" name="naissance" type="date" required></div>
+      </div>
+      <button class="btn btn-bleu"><span data-l="fr">Consulter</span><span data-l="en" hidden>Check</span></button>
+    </form>
+    <div id="resultat-suivi" aria-live="polite"></div>
+    <p class="note" data-l="fr">Toute démarche commencée en ligne doit être validée en personne au Consulat général, avec les pièces originales.</p>
+    <p class="note" data-l="en" hidden>Any procedure started online must be completed in person at the Consulate General, with the original documents.</p>
+  </div>
+</section>
+</main>
+<script src="config-app.js"></script>
+<script src="suivi.js" defer></script>
+
+
+<footer class="pied">
+  <div class="conteneur">
+    <div>
+      <h4 data-l="fr">Consulat général de la République du Tchad à Douala</h4>
+      <h4 data-l="en" hidden>Consulate General of the Republic of Chad in Douala</h4>
+      <p>Douala-Bonapriso, avenue Charles de Gaulle<br>+237 658 57 22 30</p>
+    </div>
+    <div>
+      <h4 data-l="fr">Rubriques</h4><h4 data-l="en" hidden>Sections</h4>
+      <ul>
+        <li><a href="index.html#communiques"><span data-l="fr">Communiqués</span><span data-l="en" hidden>Notices</span></a></li>
+        <li><a href="demarches.html"><span data-l="fr">Démarches en ligne</span><span data-l="en" hidden>Online services</span></a></li>
+        <li><a href="visas.html">Visas</a></li>
+        <li><a href="agents.html"><span data-l="fr">Espace agents</span><span data-l="en" hidden>Staff area</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-l="fr">Liens utiles</h4><h4 data-l="en" hidden>Useful links</h4>
+      <ul>
+        <li><a href="https://ambassade-tchad-cameroun.com" target="_blank" rel="noopener"><span data-l="fr">Ambassade du Tchad au Cameroun</span><span data-l="en" hidden>Embassy of Chad in Cameroon</span></a></li>
+        <li><a href="https://presidence.td" target="_blank" rel="noopener"><span data-l="fr">Présidence de la République du Tchad</span><span data-l="en" hidden>Presidency of Chad</span></a></li>
+        <li><a href="https://diplomatie.gouv.td" target="_blank" rel="noopener"><span data-l="fr">Ministère des Affaires étrangères du Tchad</span><span data-l="en" hidden>Ministry of Foreign Affairs of Chad</span></a></li>
+        <li><a href="https://www.prc.cm" target="_blank" rel="noopener"><span data-l="fr">Présidence de la République du Cameroun</span><span data-l="en" hidden>Presidency of Cameroon</span></a></li>
+        <li><a href="urgences.html"><span data-l="fr">Urgences consulaires</span><span data-l="en" hidden>Consular emergencies</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+237658572230"><span data-l="fr">Appeler</span><span data-l="en" hidden>Call</span></a></li>
+        <li><a href="mailto:directionconsulaire@gmail.com"><span data-l="fr">Écrire</span><span data-l="en" hidden>Email</span></a></li>
+      </ul>
+    </div>
+    <div class="papier-pied">
+      Douala-Bonapriso, avenue Charles de Gaulle, carrefour Armée de l'air<br>
+      <span data-l="fr">Tél.</span><span data-l="en" hidden>Tel.</span> : <a href="tel:+237658572230">+237 658 57 22 30</a> / E-mail : <a href="mailto:directionconsulaire@gmail.com">directionconsulaire@gmail.com</a>
+    </div>
+    <div class="bas">
+      <span>© 2026 <span data-l="fr">Consulat général de la République du Tchad à Douala</span><span data-l="en" hidden>Consulate General of the Republic of Chad in Douala</span></span>
+      <span><span data-l="fr">Armoiries : </span><span data-l="en" hidden>Coat of arms: </span><a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chad.svg" target="_blank" rel="noopener">Milenioscuro</a>, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a></span>
+      <span><a href="mentions-legales.html"><span data-l="fr">Mentions légales</span><span data-l="en" hidden>Legal notice</span></a> · <a href="confidentialite.html"><span data-l="fr">Confidentialité</span><span data-l="en" hidden>Privacy</span></a></span>
+      <span data-l="fr">Unité – Travail – Progrès</span><span data-l="en" hidden>Unity – Work – Progress</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

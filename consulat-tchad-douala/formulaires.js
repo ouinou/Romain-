@@ -186,6 +186,12 @@
     var APP = window.CGTD_APP || {};
     var envoi = zone && APP.api ? zone.querySelector('[data-action="envoyer"]') : null;
     var etat = zone ? zone.querySelector('.etat-envoi') : null;
+    if (APP.api && APP.demo && envoi) {
+      var avis = document.createElement('p'); avis.className = 'avis-demo';
+      avis.innerHTML = '<span data-l="fr"' + (L() === 'en' ? ' hidden' : '') + '>Site de démonstration : n\'envoyez pas de vraies informations personnelles.</span>' +
+        '<span data-l="en"' + (L() === 'en' ? '' : ' hidden') + '>Demonstration site: do not send real personal information.</span>';
+      envoi.parentNode.insertBefore(avis, envoi);
+    }
     if (APP.api) {
       document.querySelectorAll('.sans-envoi').forEach(function (x) { x.hidden = true; });
       document.querySelectorAll('.avec-envoi').forEach(function (x) { x.hidden = false; });

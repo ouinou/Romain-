@@ -16,6 +16,7 @@ TITRES = {
     "laissez-passer.html": "Demande de laissez-passer",
     "visas.html": "Visas pour le Tchad",
     "agents.html": "Espace agents",
+    "suivi.html": "Suivre ma demande",
     "mentions-legales.html": "Mentions légales",
     "confidentialite.html": "Politique de confidentialité",
     "communiques/0037-cgtd-2026.html": "Communiqué N° 0037/CGTD/2026 – Retrait des passeports biométriques",

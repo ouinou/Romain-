@@ -1,0 +1,24 @@
+<main>
+<div class="conteneur">
+  <p class="fil"><a href="index.html"><span data-l="fr">Accueil</span><span data-l="en" hidden>Home</span></a> › <a href="demarches.html"><span data-l="fr">Démarches en ligne</span><span data-l="en" hidden>Online services</span></a> › <span data-l="fr">Suivre ma demande</span><span data-l="en" hidden>Track my application</span></p>
+</div>
+<section>
+  <div class="conteneur document">
+    <h2 data-l="fr">Suivre ma demande</h2><h2 data-l="en" hidden>Track my application</h2>
+    <p data-l="fr">Saisissez la référence inscrite sur votre fiche et la date de naissance indiquée dans la demande (pour un acte de naissance : celle de l'enfant).</p>
+    <p data-l="en" hidden>Enter the reference shown on your form and the date of birth given in the application (for a birth certificate: the child's).</p>
+    <form id="form-suivi" class="demarche suivi-form">
+      <div class="champs">
+        <div class="champ"><label for="reference"><span data-l="fr">Référence</span><span data-l="en" hidden>Reference</span></label><input id="reference" name="reference" required placeholder="CGTD-CC-20261217-ABC123" autocomplete="off"></div>
+        <div class="champ"><label for="naissance"><span data-l="fr">Date de naissance</span><span data-l="en" hidden>Date of birth</span></label><input id="naissance" name="naissance" type="date" required></div>
+      </div>
+      <button class="btn btn-bleu"><span data-l="fr">Consulter</span><span data-l="en" hidden>Check</span></button>
+    </form>
+    <div id="resultat-suivi" aria-live="polite"></div>
+    <p class="note" data-l="fr">Toute démarche commencée en ligne doit être validée en personne au Consulat général, avec les pièces originales.</p>
+    <p class="note" data-l="en" hidden>Any procedure started online must be completed in person at the Consulate General, with the original documents.</p>
+  </div>
+</section>
+</main>
+<script src="config-app.js"></script>
+<script src="suivi.js" defer></script>
