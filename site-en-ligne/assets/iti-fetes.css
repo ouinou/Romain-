@@ -22,3 +22,4 @@
 .iti-carte-voeux .barre{position:absolute;left:0;bottom:0;height:3px;background:var(--iti-accent,#e8b860);width:100%;transform-origin:left;animation:itiBarre 12s linear forwards}
 @keyframes itiBarre{to{transform:scaleX(0)}}
 @media (prefers-reduced-motion:reduce){.iti-bonnet{animation:none;transform:rotate(-12deg)}.iti-carte-voeux .barre{animation:none}}
+.iti-carte-voeux .sig span{display:block;margin-top:3px;font-weight:400;font-size:13px;letter-spacing:.02em;text-transform:none;color:#cfd8e6}

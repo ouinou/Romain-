@@ -89,7 +89,7 @@
      '<div class="logo"><img src="/iti-logo.webp" alt="ITI"></div>'+
      '<h2>'+val(fete.titre,y)+'</h2>'+(sous?'<h3>'+sous+'</h3>':'')+
      '<p>'+val(fete.texte,y)+'</p>'+
-     '<div class="sig">L\'équipe ITI</div><button class="ok">Découvrir le site</button><div class="barre"></div></div>';
+     '<div class="sig">Ouinou Ngassala Romain<span>Fondateur d\'ITI</span></div><button class="ok">Découvrir le site</button><div class="barre"></div></div>';
     document.body.appendChild(d);
     if(fete.bonnet){var logo=d.querySelector('.logo');logo.insertAdjacentHTML('beforeend',BONNET);
       var bb=logo.lastChild;bb.style.left='44px';bb.style.top='-24px';bb.style.width='56px';}
