@@ -105,3 +105,10 @@ a:hover .iti-carte-photo img { transform: scale(1.06); }
 .iti-objet figcaption span { color: var(--muted); font-size: .93rem; }
 @media (max-width: 1100px) { .iti-objets { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .iti-objets { grid-template-columns: 1fr; } .iti-3d-scene { height: 240px; } }
+/* Fichiers à télécharger dans les articles */
+.iti-fichier{display:flex;align-items:center;gap:16px;margin:24px 0;padding:16px 18px;border:1px solid #dfe4ea;border-radius:12px;background:#f7f9fb;text-decoration:none;color:#16324f;transition:border-color .2s,box-shadow .2s,transform .2s}
+.iti-fichier:hover{border-color:#e8501f;box-shadow:0 8px 22px rgba(22,50,79,.10);transform:translateY(-1px)}
+.iti-fichier-type{flex:none;width:54px;height:62px;border-radius:6px;background:#16324f;color:#fff;display:flex;align-items:flex-end;justify-content:center;padding-bottom:9px;font:700 13px/1 system-ui,sans-serif;letter-spacing:.04em;position:relative}
+.iti-fichier-type::before{content:"";position:absolute;top:0;right:0;border-style:solid;border-width:0 14px 14px 0;border-color:#f7f9fb #f7f9fb #3d5a7a #3d5a7a}
+.iti-fichier-nom{display:flex;flex-direction:column;font-weight:600;word-break:break-word}
+.iti-fichier-nom small{margin-top:4px;font-weight:600;font-size:13px;color:#e8501f}
